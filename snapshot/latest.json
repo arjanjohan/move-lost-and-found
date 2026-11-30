@@ -1,149 +1,149 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-23T14:38:39.716Z",
+  "generatedAt": "2026-11-30T16:29:03.768Z",
   "prices": {
     "0x000000000000000000000000000000000000000000000000000000000000000a": {
-      "usd": 0.379943,
+      "usd": 0.373854,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:46:53.000Z",
       "source": "coingecko simple/price"
     },
     "0x07fd500c11216f0fe3095d0c4b8aa4d64a4e2e04f83758462f2b127255643615::thl_coin::THL": {
-      "usd": 0.00524169,
+      "usd": 0.0056238,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "movement:0x000000000000000000000000000000000000000000000000000000000000000a": {
-      "usd": 0.00450238,
+      "usd": 0.00448645,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0xf22bede237a07e121b56d91a491eb7bcdfd1f5907926a9e58338f964a01b17fa::asset::USDC": {
-      "usd": 0.999615,
+      "usd": 0.999566,
       "decimals": 6,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0xf22bede237a07e121b56d91a491eb7bcdfd1f5907926a9e58338f964a01b17fa::asset::USDT": {
-      "usd": 0.999043,
+      "usd": 0.999072,
       "decimals": 6,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0xf22bede237a07e121b56d91a491eb7bcdfd1f5907926a9e58338f964a01b17fa::asset::WETH": {
-      "usd": 1714.22,
+      "usd": 1647.22,
       "decimals": 6,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0x159df6b7689437016108a019fd5bef736bac692b6d4a1f10c941f6fbb9a74ca6::oft::CakeOFT": {
-      "usd": 1.54,
+      "usd": 1.53,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0x8b107b816356295ea62750020edea701bfc6d11575953d0e146c20d7b9409300::oft::BTCbOFT": {
-      "usd": 61111,
+      "usd": 59223,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0x5e156f1207d0ebfa19a9eeff00d62a282278fb8719f4fab3a586a0a2c0fffbea::coin::T": {
-      "usd": 0.999615,
+      "usd": 0.999566,
       "decimals": 6,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0x6f986d146e4a90b828d8c12c14b6f4e003fdff11a8eecceceb63744363eaac01::mod_coin::MOD": {
-      "usd": 0.991644,
+      "usd": 0.999109,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0x821c94e69bc7ca058c913b7b5e6b0a5c9fd1523d58723a966fb8c1f5ea888105": {
-      "usd": 0.412147,
+      "usd": 0.378758,
       "decimals": 8,
-      "at": "2026-11-19T21:03:23.000Z",
+      "at": "2026-11-30T09:09:11.000Z",
       "source": "coingecko simple/price"
     },
     "0xa259be733b6a759909f92815927fa213904df6540519568692caf0b068fe8e62": {
-      "usd": 0.378809,
+      "usd": 0.373002,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0x111ae3e5bc816a5e63c2da97d0aa3886519e0cd5e4b046659fa35796bd11542a::amapt_token::AmnisApt": {
-      "usd": 0.378809,
+      "usd": 0.373002,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0x357b0b74bc833e95a115ad22604854d6b0fca151cecd94111770e5d6ffc9dc2b": {
-      "usd": 0.999043,
+      "usd": 0.999069,
       "decimals": 6,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:46:46.000Z",
       "source": "coingecko simple/price"
     },
     "0xbae207659db88bea0cbead6da0ed00aac12edcdda169e591cd41c94180b46f3b": {
-      "usd": 0.999618,
+      "usd": 0.999566,
       "decimals": 6,
-      "at": "2026-11-23T12:51:23.000Z",
+      "at": "2026-11-30T13:46:53.000Z",
       "source": "coingecko simple/price"
     },
     "0xb30a694a344edee467d9f82330bbe7c3b89f440a1ecd2da1f3bca266560fce69": {
       "usd": 1.26,
       "decimals": 6,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:46:53.000Z",
       "source": "coingecko simple/price"
     },
     "0x05fabd1b12e39967a3c24e91b7b8f67719a6dacee74f3c8b9fb7d93e855437d2": {
-      "usd": 0.999709,
+      "usd": 0.998893,
       "decimals": 6,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:46:53.000Z",
       "source": "coingecko simple/price"
     },
     "0x81214a80d82035a190fcb76b6ff3c0145161c3a9f33d137f2bbaee4cfec8a387": {
-      "usd": 61083,
+      "usd": 59214,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "movement:0x51ffc9885233adf3dd411078cad57535ed1982013dc82d9d6c433a55f2e0035d": {
-      "usd": 1857.75,
+      "usd": 1779.31,
       "decimals": 8,
-      "at": "2026-11-23T12:51:17.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "movement:0x0658f4ef6f76c8eeffdc06a30946f3f06723a7f9532e2413312b2a612183759c": {
-      "usd": 61164,
+      "usd": 59475,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "movement:0x2f6af255328fe11b88d840d1e367e946ccd16bd7ebddd6ee7e2ef9f7ae0c53ef": {
-      "usd": 1864.91,
+      "usd": 1804.23,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:47:01.000Z",
       "source": "coingecko simple/price"
     },
     "0x42556039b88593e768c97ab1a3ab0c6a17230825769304482dff8fdebe4c002b": {
-      "usd": 0.41246655393502,
+      "usd": 0.40585632859356,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:46:53.000Z",
       "source": "derived: Kofi get_exchange_rate less get_withdrawal_fee x APT (coingecko)"
     },
     "0x111ae3e5bc816a5e63c2da97d0aa3886519e0cd5e4b046659fa35796bd11542a::stapt_token::StakedApt": {
-      "usd": 0.46317302102388996,
+      "usd": 0.45590125498944,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:46:53.000Z",
       "source": "derived: Amnis stapt_price x APT (coingecko)"
     },
     "0xfaf4e633ae9eb31366c9ca24214231760926576c7b625313b3688b5e900731f6::staking::StakedThalaAPT": {
-      "usd": 0.4862177998922526,
+      "usd": 0.4787932727748862,
       "decimals": 8,
-      "at": "2026-11-23T12:51:27.000Z",
+      "at": "2026-11-30T13:46:53.000Z",
       "source": "derived: Thala thAPT_sthAPT_exchange_rate less unstake_APT_fee_bps x APT (coingecko)"
     }
   },
@@ -157,96 +157,96 @@
   "markets": {
     "0x821c94e69bc7ca058c913b7b5e6b0a5c9fd1523d58723a966fb8c1f5ea888105": {
       "1": {
-        "verdict": "usable",
-        "ratio": 0.9998646111112036,
-        "quotedAt": "2026-11-23T13:02:23.373Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.116Z",
+        "detail": "HTTP 429"
       },
       "3": {
-        "verdict": "usable",
-        "ratio": 0.9998620819574716,
-        "quotedAt": "2026-11-23T13:02:23.378Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.118Z",
+        "detail": "HTTP 429"
       },
       "10": {
-        "verdict": "usable",
-        "ratio": 0.9998527112965959,
-        "quotedAt": "2026-11-23T13:02:23.352Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.117Z",
+        "detail": "HTTP 429"
       },
       "30": {
-        "verdict": "usable",
-        "ratio": 0.9998211596900644,
-        "quotedAt": "2026-11-23T13:02:23.373Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.118Z",
+        "detail": "HTTP 429"
       },
       "100": {
-        "verdict": "usable",
-        "ratio": 0.9996917256480864,
-        "quotedAt": "2026-11-23T13:02:23.579Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.143Z",
+        "detail": "HTTP 429"
       },
       "300": {
-        "verdict": "usable",
-        "ratio": 0.9991682010358972,
-        "quotedAt": "2026-11-23T13:02:23.585Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.142Z",
+        "detail": "HTTP 429"
       },
       "1000": {
-        "verdict": "usable",
-        "ratio": 0.9984762066642908,
-        "quotedAt": "2026-11-23T13:02:23.908Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.325Z",
+        "detail": "HTTP 429"
       },
       "0.3": {
-        "verdict": "usable",
-        "ratio": 0.9998654875127173,
-        "quotedAt": "2026-11-23T13:02:22.931Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:48.894Z",
+        "detail": "HTTP 429"
       },
       "0.1": {
-        "verdict": "usable",
-        "ratio": 0.9998657281415844,
-        "quotedAt": "2026-11-23T13:02:22.932Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:48.894Z",
+        "detail": "HTTP 429"
       }
     },
     "0x42556039b88593e768c97ab1a3ab0c6a17230825769304482dff8fdebe4c002b": {
       "1": {
-        "verdict": "usable",
-        "ratio": 0.9972322131701042,
-        "quotedAt": "2026-11-23T13:02:23.935Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.325Z",
+        "detail": "HTTP 429"
       },
       "3": {
-        "verdict": "usable",
-        "ratio": 0.994533079099755,
-        "quotedAt": "2026-11-23T13:02:23.929Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.336Z",
+        "detail": "HTTP 429"
       },
       "10": {
-        "verdict": "usable",
-        "ratio": 0.9930780907704269,
-        "quotedAt": "2026-11-23T13:02:23.971Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.337Z",
+        "detail": "HTTP 429"
       },
       "30": {
-        "verdict": "usable",
-        "ratio": 0.9913985052459984,
-        "quotedAt": "2026-11-23T13:02:24.151Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.372Z",
+        "detail": "HTTP 429"
       },
       "100": {
-        "verdict": "usable",
-        "ratio": 0.987039064907294,
-        "quotedAt": "2026-11-23T13:02:24.154Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.371Z",
+        "detail": "HTTP 429"
       },
       "300": {
-        "verdict": "usable",
-        "ratio": 0.9777148017661247,
-        "quotedAt": "2026-11-23T13:02:24.180Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.389Z",
+        "detail": "HTTP 429"
       },
       "1000": {
-        "verdict": "usable",
-        "ratio": 0.8395515588988726,
-        "quotedAt": "2026-11-23T13:02:24.225Z"
-      },
-      "0.1": {
-        "verdict": "usable",
-        "ratio": 1.000011648193539,
-        "quotedAt": "2026-11-23T13:02:23.891Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.382Z",
+        "detail": "HTTP 429"
       },
       "0.3": {
-        "verdict": "usable",
-        "ratio": 0.9991543448079582,
-        "quotedAt": "2026-11-23T13:02:23.971Z"
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.325Z",
+        "detail": "HTTP 429"
+      },
+      "0.1": {
+        "verdict": "unknown",
+        "quotedAt": "2026-11-30T14:04:49.331Z",
+        "detail": "HTTP 429"
       }
     }
   },
@@ -275,54 +275,54 @@
         "scope": "current_delegator_balances rows with pool_type=inactive_shares and shares>0 (stake_processor)",
         "enumeration": {
           "pages": 121,
-          "newCandidates": 69,
-          "candidates": 9631,
-          "start": "2026-11-23T12:51:42.348Z",
-          "end": "2026-11-23T12:51:49.614Z"
+          "newCandidates": 64,
+          "candidates": 9695,
+          "start": "2026-11-30T13:47:13.038Z",
+          "end": "2026-11-30T13:47:21.530Z"
         },
         "verification": {
-          "read": 8063,
+          "read": 8526,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T12:51:49.956Z",
-          "ledgerFrom": "8184750079",
-          "end": "2026-11-23T12:52:50.661Z",
-          "ledgerTo": "8184760899"
+          "start": "2026-11-30T13:47:21.890Z",
+          "ledgerFrom": "8288635917",
+          "end": "2026-11-30T13:48:44.840Z",
+          "ledgerTo": "8288649456"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184748455",
-          "timestamp": "2026-11-23T12:51:40.191235Z"
+          "version": "8288634225",
+          "timestamp": "2026-11-30T13:47:11.700597Z"
         },
         "watermarkAfter": {
-          "version": "8184749833",
-          "timestamp": "2026-11-23T12:51:48.409459Z"
+          "version": "8288635612",
+          "timestamp": "2026-11-30T13:47:20.019455Z"
         },
         "sanity": {
           "check": "per pool: sum of delegator inactive stake <= stake::get_stake(pool).inactive",
           "ok": true,
-          "detail": "64 pools, 0 violations"
+          "detail": "65 pools, 0 violations"
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T12:52:50.661Z",
+      "lastSuccessAt": "2026-11-30T13:48:44.840Z",
       "totals": {
         "face": {
-          "positions": 8195,
-          "owners": 7523,
-          "usd": 1350646.1535753512,
+          "positions": 8199,
+          "owners": 7526,
+          "usd": 2797166.6086183344,
           "unpriced": 0,
-          "ownersMin10": 779
+          "ownersMin10": 783
         },
         "byStatus": {
           "recoverable": {
-            "positions": 8177,
-            "owners": 7505,
-            "usd": 1258452.4739549872,
+            "positions": 8181,
+            "owners": 7508,
+            "usd": 2730549.4935624734,
             "unpriced": 0,
-            "ownersMin10": 776
+            "ownersMin10": 780
           },
           "team_gated": {
             "positions": 0,
@@ -341,7 +341,7 @@
           "contract_held": {
             "positions": 18,
             "owners": 18,
-            "usd": 92193.67962036414,
+            "usd": 66617.11505586088,
             "unpriced": 0,
             "ownersMin10": 3
           },
@@ -355,11 +355,11 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 8177,
-            "owners": 7505,
-            "usd": 1258452.4739549872,
+            "positions": 8181,
+            "owners": 7508,
+            "usd": 2730549.4935624734,
             "unpriced": 0,
-            "ownersMin10": 776
+            "ownersMin10": 780
           },
           "team_gated": {
             "positions": 0,
@@ -378,7 +378,7 @@
           "contract_held": {
             "positions": 18,
             "owners": 18,
-            "usd": 92193.67962036414,
+            "usd": 66617.11505586088,
             "unpriced": 0,
             "ownersMin10": 3
           },
@@ -392,57 +392,57 @@
         },
         "aged": {
           "ge30": {
-            "positions": 7975,
-            "owners": 7312,
-            "usd": 373379.91921424447,
+            "positions": 7993,
+            "owners": 7328,
+            "usd": 369037.41047589266,
             "unpriced": 0,
             "ownersMin10": 708
           },
           "ge90": {
-            "positions": 7826,
-            "owners": 7176,
-            "usd": 336987.5812725336,
+            "positions": 7829,
+            "owners": 7178,
+            "usd": 331883.6195832782,
             "unpriced": 0,
-            "ownersMin10": 654
+            "ownersMin10": 646
           },
           "ge180": {
-            "positions": 7660,
-            "owners": 7022,
-            "usd": 289873.19998452766,
+            "positions": 7668,
+            "owners": 7029,
+            "usd": 301723.86225335865,
             "unpriced": 0,
-            "ownersMin10": 620
+            "ownersMin10": 613
           }
         },
         "agedEstimated": {
           "ge30": {
-            "positions": 94,
-            "owners": 94,
-            "usd": 3308.870758490463,
+            "positions": 96,
+            "owners": 96,
+            "usd": 3264.2667130114587,
             "unpriced": 0,
             "ownersMin10": 24
           },
           "ge90": {
             "positions": 81,
             "owners": 81,
-            "usd": 2581.645989858969,
+            "usd": 2540.272303721181,
             "unpriced": 0,
             "ownersMin10": 18
           },
           "ge180": {
             "positions": 73,
             "owners": 73,
-            "usd": 2541.8763884557297,
+            "usd": 2501.140053454676,
             "unpriced": 0,
             "ownersMin10": 18
           }
         },
         "byAgeBasis": {
           "onchain_maturity": {
-            "positions": 8057,
-            "owners": 7391,
-            "usd": 794878.2276908734,
+            "positions": 8053,
+            "owners": 7386,
+            "usd": 479415.50807764445,
             "unpriced": 0,
-            "ownersMin10": 743
+            "ownersMin10": 740
           },
           "protocol_closure": {
             "positions": 0,
@@ -452,28 +452,28 @@
             "ownersMin10": 0
           },
           "position_interaction": {
-            "positions": 105,
-            "owners": 105,
-            "usd": 462929.7150141401,
+            "positions": 112,
+            "owners": 112,
+            "usd": 2250499.7796096234,
             "unpriced": 0,
-            "ownersMin10": 27
+            "ownersMin10": 34
           },
           "unknown": {
-            "positions": 15,
-            "owners": 15,
-            "usd": 644.5312499733751,
+            "positions": 16,
+            "owners": 16,
+            "usd": 634.2058752044808,
             "unpriced": 0,
             "ownersMin10": 5
           }
         },
         "headline": {
-          "positions": 7826,
-          "owners": 7176,
-          "usd": 336987.5812725336,
+          "positions": 7829,
+          "owners": 7178,
+          "usd": 331883.6195832782,
           "unpriced": 0,
-          "ownersMin10": 654
+          "ownersMin10": 646
         },
-        "headlineTopOwnerShare": 0.4970938797688371,
+        "headlineTopOwnerShare": 0.4966495871361011,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -489,15 +489,15 @@
         },
         {
           "upTo": 10,
-          "positions": 3162
+          "positions": 3167
         },
         {
           "upTo": 100,
-          "positions": 681
+          "positions": 671
         },
         {
           "upTo": 1000,
-          "positions": 106
+          "positions": 108
         },
         {
           "upTo": 10000,
@@ -505,7 +505,7 @@
         },
         {
           "upTo": null,
-          "positions": 9
+          "positions": 16
         }
       ],
       "unpriced": {
@@ -539,28 +539,33 @@
           "pages": 184,
           "newCandidates": 0,
           "candidates": 6838,
-          "start": "2026-11-23T12:52:51.514Z",
-          "end": "2026-11-23T12:53:32.765Z"
+          "start": "2026-11-30T13:48:45.797Z",
+          "end": "2026-11-30T13:49:27.569Z"
         },
         "verification": {
-          "read": 6659,
-          "incomplete": 0,
-          "notReread": 0,
-          "start": "2026-11-23T12:53:33.037Z",
-          "ledgerFrom": "8184767997",
-          "end": "2026-11-23T12:54:42.816Z",
-          "ledgerTo": "8184779653"
+          "read": 6689,
+          "incomplete": 8,
+          "notReread": 8,
+          "start": "2026-11-30T13:49:27.860Z",
+          "ledgerFrom": "8288656608",
+          "end": "2026-11-30T13:54:49.157Z",
+          "ledgerTo": "8288712794"
         },
-        "completeness": "complete",
-        "degradedReasons": [],
-        "errors": [],
+        "completeness": "degraded",
+        "degradedReasons": [
+          "8 owners read incompletely; their previous positions are kept",
+          "8 positions not re-read this run"
+        ],
+        "errors": [
+          "pool 0xc41e4eded759ab4a31e999bbef6d14361fd94bea59db8310703b1668af98a23d: Error: indexer: HTTP 408 {\"errors\":[{\"message\":\"Request Timed Out: Upstream took longer than 10000ms to respond\",\"extensions\":{\"code\":\"408\"}}]}"
+        ],
         "watermarkBefore": {
-          "version": "8184760690",
-          "timestamp": "2026-11-23T12:52:49.389757Z"
+          "version": "8288649391",
+          "timestamp": "2026-11-30T13:48:44.339929Z"
         },
         "watermarkAfter": {
-          "version": "8184767638",
-          "timestamp": "2026-11-23T12:53:30.590005Z"
+          "version": "8288656464",
+          "timestamp": "2026-11-30T13:49:26.704612Z"
         },
         "sanity": {
           "check": "per pool: sum of delegator active stake <= stake::get_stake(pool).active",
@@ -572,19 +577,19 @@
       "lastSuccessAt": "2026-11-23T12:54:42.816Z",
       "totals": {
         "face": {
-          "positions": 6682,
-          "owners": 6606,
-          "usd": 4593102.177913925,
+          "positions": 6666,
+          "owners": 6590,
+          "usd": 2721462.342245724,
           "unpriced": 0,
-          "ownersMin10": 1123
+          "ownersMin10": 1083
         },
         "byStatus": {
           "recoverable": {
-            "positions": 6661,
-            "owners": 6590,
-            "usd": 4428619.1709853895,
+            "positions": 6645,
+            "owners": 6574,
+            "usd": 2561408.3634949424,
             "unpriced": 0,
-            "ownersMin10": 1120
+            "ownersMin10": 1080
           },
           "team_gated": {
             "positions": 0,
@@ -596,14 +601,14 @@
           "blocked": {
             "positions": 12,
             "owners": 12,
-            "usd": 1.13147289840328,
+            "usd": 1.11333981402384,
             "unpriced": 0,
             "ownersMin10": 0
           },
           "contract_held": {
             "positions": 9,
             "owners": 4,
-            "usd": 164481.87545563723,
+            "usd": 160052.86541096782,
             "unpriced": 0,
             "ownersMin10": 3
           },
@@ -617,11 +622,11 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 6661,
-            "owners": 6590,
-            "usd": 4428619.1709853895,
+            "positions": 6645,
+            "owners": 6574,
+            "usd": 2561408.3634949424,
             "unpriced": 0,
-            "ownersMin10": 1120
+            "ownersMin10": 1080
           },
           "team_gated": {
             "positions": 0,
@@ -633,14 +638,14 @@
           "blocked": {
             "positions": 12,
             "owners": 12,
-            "usd": 1.13147289840328,
+            "usd": 1.11333981402384,
             "unpriced": 0,
             "ownersMin10": 0
           },
           "contract_held": {
             "positions": 9,
             "owners": 4,
-            "usd": 164481.87545563723,
+            "usd": 160052.86541096782,
             "unpriced": 0,
             "ownersMin10": 3
           },
@@ -654,25 +659,25 @@
         },
         "aged": {
           "ge30": {
-            "positions": 6644,
-            "owners": 6573,
-            "usd": 4424904.462008115,
+            "positions": 6628,
+            "owners": 6557,
+            "usd": 2557753.1867710915,
             "unpriced": 0,
-            "ownersMin10": 1118
+            "ownersMin10": 1078
           },
           "ge90": {
-            "positions": 6016,
-            "owners": 5964,
-            "usd": 4390725.878799132,
+            "positions": 6002,
+            "owners": 5950,
+            "usd": 2524319.1532388763,
             "unpriced": 0,
-            "ownersMin10": 1043
+            "ownersMin10": 1005
           },
           "ge180": {
-            "positions": 5932,
-            "owners": 5883,
-            "usd": 246137.4733172205,
+            "positions": 5926,
+            "owners": 5877,
+            "usd": 241145.07970863927,
             "unpriced": 0,
-            "ownersMin10": 1006
+            "ownersMin10": 975
           }
         },
         "agedEstimated": {
@@ -707,11 +712,11 @@
             "ownersMin10": 0
           },
           "protocol_closure": {
-            "positions": 6661,
-            "owners": 6590,
-            "usd": 4428619.1709853895,
+            "positions": 6645,
+            "owners": 6574,
+            "usd": 2561408.3634949424,
             "unpriced": 0,
-            "ownersMin10": 1120
+            "ownersMin10": 1080
           },
           "position_interaction": {
             "positions": 0,
@@ -729,13 +734,13 @@
           }
         },
         "headline": {
-          "positions": 6016,
-          "owners": 5964,
-          "usd": 4390725.878799132,
+          "positions": 6002,
+          "owners": 5950,
+          "usd": 2524319.1532388763,
           "unpriced": 0,
-          "ownersMin10": 1043
+          "ownersMin10": 1005
         },
-        "headlineTopOwnerShare": 0.10908587848491673,
+        "headlineTopOwnerShare": 0.18669994034095613,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -751,15 +756,15 @@
         },
         {
           "upTo": 10,
-          "positions": 5531
+          "positions": 5556
         },
         {
           "upTo": 100,
-          "positions": 1004
+          "positions": 973
         },
         {
           "upTo": 1000,
-          "positions": 93
+          "positions": 90
         },
         {
           "upTo": 10000,
@@ -767,7 +772,7 @@
         },
         {
           "upTo": null,
-          "positions": 19
+          "positions": 12
         }
       ],
       "unpriced": {
@@ -800,55 +805,53 @@
         "scope": "senders of 0xfaf4e633ae9eb31366c9ca24214231760926576c7b625313b3688b5e900731f6::scripts::request_unstake_APT entry calls (calls made by other contracts excluded)",
         "enumeration": {
           "pages": 1,
-          "newCandidates": 2,
-          "candidates": 2473,
-          "start": "2026-11-23T12:54:43.446Z",
-          "end": "2026-11-23T12:54:43.643Z",
-          "cursor": "{\"0xfaf4e633ae9eb31366c9ca24214231760926576c7b625313b3688b5e900731f6::scripts::request_unstake_APT\":\"8149975822\"}"
+          "newCandidates": 1,
+          "candidates": 2474,
+          "start": "2026-11-30T13:54:49.906Z",
+          "end": "2026-11-30T13:54:50.110Z",
+          "cursor": "{\"0xfaf4e633ae9eb31366c9ca24214231760926576c7b625313b3688b5e900731f6::scripts::request_unstake_APT\":\"8278017224\"}"
         },
         "verification": {
-          "read": 1340,
+          "read": 1718,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T12:54:43.868Z",
-          "ledgerFrom": "8184779811",
-          "end": "2026-11-23T12:54:52.078Z",
-          "ledgerTo": "8184781327"
+          "start": "2026-11-30T13:54:50.357Z",
+          "ledgerFrom": "8288712947",
+          "end": "2026-11-30T13:55:04.168Z",
+          "ledgerTo": "8288715138"
         },
-        "completeness": "degraded",
-        "degradedReasons": [
-          "sanity check failed"
-        ],
+        "completeness": "complete",
+        "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184779617",
-          "timestamp": "2026-11-23T12:54:42.326208Z"
+          "version": "8288712499",
+          "timestamp": "2026-11-30T13:54:47.491158Z"
         },
         "watermarkAfter": {
-          "version": "8184779617",
-          "timestamp": "2026-11-23T12:54:42.326208Z"
+          "version": "8288712659",
+          "timestamp": "2026-11-30T13:54:48.284434Z"
         },
         "sanity": {
           "check": "matured requests found <= TLSD.apt_pending_withdrawal (APT held for claims)",
-          "ok": false,
-          "detail": "matured 3871446194180 of 49159458658 held (7875.28%)"
+          "ok": true,
+          "detail": "matured 3871478079642 of 6677059825108 held (57.98%)"
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-02T11:22:08.557Z",
+      "lastSuccessAt": "2026-11-30T13:55:04.168Z",
       "totals": {
         "face": {
-          "positions": 1091,
-          "owners": 950,
-          "usd": 14709.28881355333,
+          "positions": 1092,
+          "owners": 951,
+          "usd": 14473.675659864815,
           "unpriced": 0,
           "ownersMin10": 55
         },
         "byStatus": {
           "recoverable": {
-            "positions": 1091,
-            "owners": 950,
-            "usd": 14709.28881355333,
+            "positions": 1092,
+            "owners": 951,
+            "usd": 14473.675659864815,
             "unpriced": 0,
             "ownersMin10": 55
           },
@@ -883,9 +886,9 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 1091,
-            "owners": 950,
-            "usd": 14709.28881355333,
+            "positions": 1092,
+            "owners": 951,
+            "usd": 14473.675659864815,
             "unpriced": 0,
             "ownersMin10": 55
           },
@@ -920,23 +923,23 @@
         },
         "aged": {
           "ge30": {
-            "positions": 1085,
-            "owners": 944,
-            "usd": 14577.655566540572,
+            "positions": 1087,
+            "owners": 946,
+            "usd": 14344.570567987861,
             "unpriced": 0,
             "ownersMin10": 54
           },
           "ge90": {
-            "positions": 1065,
-            "owners": 925,
-            "usd": 13611.38745712328,
+            "positions": 1067,
+            "owners": 927,
+            "usd": 13393.251815681857,
             "unpriced": 0,
             "ownersMin10": 51
           },
           "ge180": {
-            "positions": 1048,
-            "owners": 909,
-            "usd": 13462.85739177371,
+            "positions": 1052,
+            "owners": 913,
+            "usd": 13247.534171671692,
             "unpriced": 0,
             "ownersMin10": 49
           }
@@ -966,9 +969,9 @@
         },
         "byAgeBasis": {
           "onchain_maturity": {
-            "positions": 1091,
-            "owners": 950,
-            "usd": 14709.28881355333,
+            "positions": 1092,
+            "owners": 951,
+            "usd": 14473.675659864815,
             "unpriced": 0,
             "ownersMin10": 55
           },
@@ -995,13 +998,13 @@
           }
         },
         "headline": {
-          "positions": 1065,
-          "owners": 925,
-          "usd": 13611.38745712328,
+          "positions": 1067,
+          "owners": 927,
+          "usd": 13393.251815681857,
           "unpriced": 0,
           "ownersMin10": 51
         },
-        "headlineTopOwnerShare": 0.5543968289380801,
+        "headlineTopOwnerShare": 0.554396760496304,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -1013,11 +1016,11 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 814
+          "positions": 816
         },
         {
           "upTo": 10,
-          "positions": 222
+          "positions": 221
         },
         {
           "upTo": 100,
@@ -1069,43 +1072,43 @@
           "pages": 2,
           "newCandidates": 0,
           "candidates": 1260,
-          "start": "2026-11-23T12:54:52.391Z",
-          "end": "2026-11-23T12:54:52.791Z",
+          "start": "2026-11-30T13:55:04.493Z",
+          "end": "2026-11-30T13:55:04.904Z",
           "cursor": "{\"0x2cc52445acc4c5e5817a0ac475976fbef966fedb6e30e7db792e10619c76181f::gateway::request_withdrawal_entry\":\"8045333816\",\"0x2cc52445acc4c5e5817a0ac475976fbef966fedb6e30e7db792e10619c76181f::gateway::unstake_and_request_withdrawal_entry\":\"7467829604\"}"
         },
         "verification": {
-          "read": 616,
+          "read": 804,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T12:54:53.025Z",
-          "ledgerFrom": "8184781451",
-          "end": "2026-11-23T12:54:56.449Z",
-          "ledgerTo": "8184782111"
+          "start": "2026-11-30T13:55:05.154Z",
+          "ledgerFrom": "8288715274",
+          "end": "2026-11-30T13:55:10.970Z",
+          "ledgerTo": "8288716253"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184781059",
-          "timestamp": "2026-11-23T12:54:50.246262Z"
+          "version": "8288714872",
+          "timestamp": "2026-11-30T13:55:02.672699Z"
         },
         "watermarkAfter": {
-          "version": "8184781369",
-          "timestamp": "2026-11-23T12:54:52.202056Z"
+          "version": "8288714872",
+          "timestamp": "2026-11-30T13:55:02.672699Z"
         },
         "sanity": {
           "check": "matured tickets found vs vault::get_unlocked_apt_balance (APT ready for withdrawals)",
           "ok": null,
-          "detail": "matured 1668753551046 vs 28884677142864 unlocked (5.77%)"
+          "detail": "matured 1668753551046 vs 28881408408136 unlocked (5.77%)"
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T12:54:56.449Z",
+      "lastSuccessAt": "2026-11-30T13:55:10.970Z",
       "totals": {
         "face": {
           "positions": 502,
           "owners": 392,
-          "usd": 6340.312304450703,
+          "usd": 6238.701900727509,
           "unpriced": 0,
           "ownersMin10": 17
         },
@@ -1113,7 +1116,7 @@
           "recoverable": {
             "positions": 502,
             "owners": 392,
-            "usd": 6340.312304450703,
+            "usd": 6238.701900727509,
             "unpriced": 0,
             "ownersMin10": 17
           },
@@ -1150,7 +1153,7 @@
           "recoverable": {
             "positions": 502,
             "owners": 392,
-            "usd": 6340.312304450703,
+            "usd": 6238.701900727509,
             "unpriced": 0,
             "ownersMin10": 17
           },
@@ -1187,21 +1190,21 @@
           "ge30": {
             "positions": 502,
             "owners": 392,
-            "usd": 6340.312304450703,
+            "usd": 6238.701900727509,
             "unpriced": 0,
             "ownersMin10": 17
           },
           "ge90": {
-            "positions": 395,
-            "owners": 287,
-            "usd": 6318.664453155747,
+            "positions": 497,
+            "owners": 388,
+            "usd": 6223.162785823166,
             "unpriced": 0,
             "ownersMin10": 16
           },
           "ge180": {
-            "positions": 390,
-            "owners": 282,
-            "usd": 6300.565275540882,
+            "positions": 391,
+            "owners": 283,
+            "usd": 6199.595599723221,
             "unpriced": 0,
             "ownersMin10": 16
           }
@@ -1233,7 +1236,7 @@
           "onchain_maturity": {
             "positions": 502,
             "owners": 392,
-            "usd": 6340.312304450703,
+            "usd": 6238.701900727509,
             "unpriced": 0,
             "ownersMin10": 17
           },
@@ -1260,13 +1263,13 @@
           }
         },
         "headline": {
-          "positions": 395,
-          "owners": 287,
-          "usd": 6318.664453155747,
+          "positions": 497,
+          "owners": 388,
+          "usd": 6223.162785823166,
           "unpriced": 0,
           "ownersMin10": 16
         },
-        "headlineTopOwnerShare": 0.7509395357897637,
+        "headlineTopOwnerShare": 0.7502442674695492,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -1333,53 +1336,53 @@
           "pages": 1,
           "newCandidates": 0,
           "candidates": 4462,
-          "start": "2026-11-23T12:54:56.730Z",
-          "end": "2026-11-23T12:54:56.924Z",
+          "start": "2026-11-30T13:55:11.295Z",
+          "end": "2026-11-30T13:55:11.515Z",
           "cursor": "{\"0x8f396e4246b2ba87b51c0739ef5ea4f26515a98375308c31ac2ec1e42142a57f::stake_router::unstake\":\"8059930762\"}"
         },
         "verification": {
-          "read": 1780,
+          "read": 2639,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T12:54:57.226Z",
-          "ledgerFrom": "8184782293",
-          "end": "2026-11-23T12:55:07.296Z",
-          "ledgerTo": "8184784399"
+          "start": "2026-11-30T13:55:11.779Z",
+          "ledgerFrom": "8288716420",
+          "end": "2026-11-30T13:55:30.626Z",
+          "ledgerTo": "8288719589"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184781888",
-          "timestamp": "2026-11-23T12:54:55.133809Z"
+          "version": "8288716079",
+          "timestamp": "2026-11-30T13:55:09.718045Z"
         },
         "watermarkAfter": {
-          "version": "8184781948",
-          "timestamp": "2026-11-23T12:54:55.388796Z"
+          "version": "8288716079",
+          "timestamp": "2026-11-30T13:55:09.718045Z"
         },
         "sanity": {
           "check": "tickets found <= outstanding claims (total_claims_balance - total_claims_balance_cleared)",
           "ok": true,
-          "detail": "found 1608782966656 of 1608784960656 outstanding (99.99%)"
+          "detail": "found 1608782966656 of 1652067669715 outstanding (97.37%)"
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T12:55:07.296Z",
+      "lastSuccessAt": "2026-11-30T13:55:30.626Z",
       "totals": {
         "face": {
           "positions": 839,
           "owners": 822,
-          "usd": 6112.458267001809,
+          "usd": 6014.499472162122,
           "unpriced": 0,
-          "ownersMin10": 50
+          "ownersMin10": 49
         },
         "byStatus": {
           "recoverable": {
             "positions": 835,
             "owners": 818,
-            "usd": 6027.088946771742,
+            "usd": 5930.498288181125,
             "unpriced": 0,
-            "ownersMin10": 48
+            "ownersMin10": 47
           },
           "team_gated": {
             "positions": 0,
@@ -1391,7 +1394,7 @@
           "blocked": {
             "positions": 4,
             "owners": 4,
-            "usd": 85.36932023006763,
+            "usd": 84.00118398099636,
             "unpriced": 0,
             "ownersMin10": 2
           },
@@ -1414,9 +1417,9 @@
           "recoverable": {
             "positions": 835,
             "owners": 818,
-            "usd": 6027.088946771742,
+            "usd": 5930.498288181125,
             "unpriced": 0,
-            "ownersMin10": 48
+            "ownersMin10": 47
           },
           "team_gated": {
             "positions": 0,
@@ -1428,7 +1431,7 @@
           "blocked": {
             "positions": 4,
             "owners": 4,
-            "usd": 85.36932023006763,
+            "usd": 84.00118398099636,
             "unpriced": 0,
             "ownersMin10": 2
           },
@@ -1451,23 +1454,23 @@
           "ge30": {
             "positions": 835,
             "owners": 818,
-            "usd": 6027.088946771742,
+            "usd": 5930.498288181125,
             "unpriced": 0,
-            "ownersMin10": 48
+            "ownersMin10": 47
           },
           "ge90": {
             "positions": 835,
             "owners": 818,
-            "usd": 6027.088946771742,
+            "usd": 5930.498288181125,
             "unpriced": 0,
-            "ownersMin10": 48
+            "ownersMin10": 47
           },
           "ge180": {
             "positions": 835,
             "owners": 818,
-            "usd": 6027.088946771742,
+            "usd": 5930.498288181125,
             "unpriced": 0,
-            "ownersMin10": 48
+            "ownersMin10": 47
           }
         },
         "agedEstimated": {
@@ -1497,9 +1500,9 @@
           "onchain_maturity": {
             "positions": 835,
             "owners": 818,
-            "usd": 6027.088946771742,
+            "usd": 5930.498288181125,
             "unpriced": 0,
-            "ownersMin10": 48
+            "ownersMin10": 47
           },
           "protocol_closure": {
             "positions": 0,
@@ -1526,11 +1529,11 @@
         "headline": {
           "positions": 835,
           "owners": 818,
-          "usd": 6027.088946771742,
+          "usd": 5930.498288181125,
           "unpriced": 0,
-          "ownersMin10": 48
+          "ownersMin10": 47
         },
-        "headlineTopOwnerShare": 0.5396120201577869,
+        "headlineTopOwnerShare": 0.5396120201577873,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -1546,11 +1549,11 @@
         },
         {
           "upTo": 10,
-          "positions": 189
+          "positions": 190
         },
         {
           "upTo": 100,
-          "positions": 45
+          "positions": 44
         },
         {
           "upTo": 1000,
@@ -1595,54 +1598,54 @@
         "scope": "current owners of tokens in collection 0x40fb9ce6950a90c3677b9c4e1fcd75d2ac2933ae86efdb768955adc6730c6b8d (current_token_datas_v2 with current_token_ownerships, amount > 0)",
         "enumeration": {
           "pages": 220,
-          "newCandidates": 3,
-          "candidates": 476,
-          "start": "2026-11-23T12:55:07.607Z",
-          "end": "2026-11-23T13:00:15.164Z"
+          "newCandidates": 2,
+          "candidates": 478,
+          "start": "2026-11-30T13:55:30.952Z",
+          "end": "2026-11-30T14:01:57.418Z"
         },
         "verification": {
-          "read": 443,
+          "read": 448,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:00:15.703Z",
-          "ledgerFrom": "8184837134",
-          "end": "2026-11-23T13:00:18.784Z",
-          "ledgerTo": "8184837706"
+          "start": "2026-11-30T14:01:57.806Z",
+          "ledgerFrom": "8288795795",
+          "end": "2026-11-30T14:02:01.849Z",
+          "ledgerTo": "8288796580"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184784022",
-          "timestamp": "2026-11-23T12:55:05.087564Z"
+          "version": "8288719528",
+          "timestamp": "2026-11-30T13:55:29.902031Z"
         },
         "watermarkAfter": {
-          "version": "8184836727",
-          "timestamp": "2026-11-23T13:00:13.621339Z"
+          "version": "8288795577",
+          "timestamp": "2026-11-30T14:01:56.28754Z"
         },
         "sanity": {
           "check": "matured withdrawal tokens found <= withdrawal::total_pending_withdrawal (all open tokens)",
           "ok": true,
-          "detail": "matured 163271574891537 of 164756744447811 pending (99.09%)"
+          "detail": "matured 163191208913435 of 164820778385603 pending (99.01%)"
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:00:18.784Z",
+      "lastSuccessAt": "2026-11-30T14:02:01.849Z",
       "totals": {
         "face": {
-          "positions": 441,
-          "owners": 434,
-          "usd": 620338.9197901527,
+          "positions": 442,
+          "owners": 435,
+          "usd": 610096.8621712336,
           "unpriced": 0,
-          "ownersMin10": 163
+          "ownersMin10": 162
         },
         "byStatus": {
           "recoverable": {
-            "positions": 437,
-            "owners": 430,
-            "usd": 469200.7503000775,
+            "positions": 438,
+            "owners": 431,
+            "usd": 461380.84630426794,
             "unpriced": 0,
-            "ownersMin10": 161
+            "ownersMin10": 160
           },
           "team_gated": {
             "positions": 0,
@@ -1661,7 +1664,7 @@
           "contract_held": {
             "positions": 4,
             "owners": 4,
-            "usd": 151138.16949007468,
+            "usd": 148716.01586696526,
             "unpriced": 0,
             "ownersMin10": 2
           },
@@ -1675,11 +1678,11 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 437,
-            "owners": 430,
-            "usd": 469200.7503000775,
+            "positions": 438,
+            "owners": 431,
+            "usd": 461380.84630426794,
             "unpriced": 0,
-            "ownersMin10": 161
+            "ownersMin10": 160
           },
           "team_gated": {
             "positions": 0,
@@ -1698,7 +1701,7 @@
           "contract_held": {
             "positions": 4,
             "owners": 4,
-            "usd": 151138.16949007468,
+            "usd": 148716.01586696526,
             "unpriced": 0,
             "ownersMin10": 2
           },
@@ -1712,25 +1715,25 @@
         },
         "aged": {
           "ge30": {
-            "positions": 436,
-            "owners": 429,
-            "usd": 469194.3196013396,
+            "positions": 435,
+            "owners": 428,
+            "usd": 461252.8275380197,
             "unpriced": 0,
-            "ownersMin10": 161
+            "ownersMin10": 158
           },
           "ge90": {
-            "positions": 421,
-            "owners": 414,
-            "usd": 466844.9238297649,
+            "positions": 420,
+            "owners": 413,
+            "usd": 458946.01206474,
             "unpriced": 0,
-            "ownersMin10": 152
+            "ownersMin10": 149
           },
           "ge180": {
-            "positions": 389,
-            "owners": 382,
-            "usd": 466611.5587877187,
+            "positions": 388,
+            "owners": 381,
+            "usd": 458716.38695142267,
             "unpriced": 0,
-            "ownersMin10": 148
+            "ownersMin10": 145
           }
         },
         "agedEstimated": {
@@ -1758,11 +1761,11 @@
         },
         "byAgeBasis": {
           "onchain_maturity": {
-            "positions": 437,
-            "owners": 430,
-            "usd": 469200.7503000775,
+            "positions": 438,
+            "owners": 431,
+            "usd": 461380.84630426794,
             "unpriced": 0,
-            "ownersMin10": 161
+            "ownersMin10": 160
           },
           "protocol_closure": {
             "positions": 0,
@@ -1787,13 +1790,13 @@
           }
         },
         "headline": {
-          "positions": 421,
-          "owners": 414,
-          "usd": 466844.9238297649,
+          "positions": 420,
+          "owners": 413,
+          "usd": 458946.01206474,
           "unpriced": 0,
-          "ownersMin10": 152
+          "ownersMin10": 149
         },
-        "headlineTopOwnerShare": 0.8771535833160518,
+        "headlineTopOwnerShare": 0.8779509769884593,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -1809,7 +1812,7 @@
         },
         {
           "upTo": 10,
-          "positions": 276
+          "positions": 278
         },
         {
           "upTo": 100,
@@ -1817,7 +1820,7 @@
         },
         {
           "upTo": 1000,
-          "positions": 19
+          "positions": 18
         },
         {
           "upTo": 10000,
@@ -1860,29 +1863,29 @@
           "pages": 2,
           "newCandidates": 0,
           "candidates": 10745,
-          "start": "2026-11-23T13:00:19.064Z",
-          "end": "2026-11-23T13:00:19.458Z",
+          "start": "2026-11-30T14:02:02.166Z",
+          "end": "2026-11-30T14:02:02.564Z",
           "cursor": "{\"0x167f411fc5a678fb40d86e0af646fa8f62458b686ad8996215248447037af40c::scripts::lock\":\"7468293401\",\"0x3c4a58b4a8dffe6d14448072efcdd5a0e0089a22c6837b94f1d7e8bb1552137f::farming_vesting::convert_to_vethl\":\"3586223066\"}"
         },
         "verification": {
-          "read": 6366,
+          "read": 7817,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:00:19.708Z",
-          "ledgerFrom": "8184837898",
-          "end": "2026-11-23T13:00:54.265Z",
-          "ledgerTo": "8184844130"
+          "start": "2026-11-30T14:02:02.948Z",
+          "ledgerFrom": "8288796786",
+          "end": "2026-11-30T14:02:59.295Z",
+          "ledgerTo": "8288808068"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184837385",
-          "timestamp": "2026-11-23T13:00:16.857656Z"
+          "version": "8288796240",
+          "timestamp": "2026-11-30T14:02:00.303204Z"
         },
         "watermarkAfter": {
-          "version": "8184837625",
-          "timestamp": "2026-11-23T13:00:18.145529Z"
+          "version": "8288796577",
+          "timestamp": "2026-11-30T14:02:01.662038Z"
         },
         "sanity": {
           "check": "none",
@@ -1891,22 +1894,22 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:00:54.265Z",
+      "lastSuccessAt": "2026-11-30T14:02:59.295Z",
       "totals": {
         "face": {
-          "positions": 4912,
-          "owners": 4912,
-          "usd": 8323.002663195053,
+          "positions": 4915,
+          "owners": 4915,
+          "usd": 9015.687306364613,
           "unpriced": 0,
-          "ownersMin10": 84
+          "ownersMin10": 91
         },
         "byStatus": {
           "recoverable": {
-            "positions": 4912,
-            "owners": 4912,
-            "usd": 8323.002663195053,
+            "positions": 4915,
+            "owners": 4915,
+            "usd": 9015.687306364613,
             "unpriced": 0,
-            "ownersMin10": 84
+            "ownersMin10": 91
           },
           "team_gated": {
             "positions": 0,
@@ -1939,11 +1942,11 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 4912,
-            "owners": 4912,
-            "usd": 8323.002663195053,
+            "positions": 4915,
+            "owners": 4915,
+            "usd": 9015.687306364613,
             "unpriced": 0,
-            "ownersMin10": 84
+            "ownersMin10": 91
           },
           "team_gated": {
             "positions": 0,
@@ -1976,25 +1979,25 @@
         },
         "aged": {
           "ge30": {
-            "positions": 4909,
-            "owners": 4909,
-            "usd": 8301.121171538847,
+            "positions": 4911,
+            "owners": 4911,
+            "usd": 8940.403862239691,
             "unpriced": 0,
-            "ownersMin10": 82
+            "ownersMin10": 89
           },
           "ge90": {
-            "positions": 4883,
-            "owners": 4883,
-            "usd": 7764.874893107557,
+            "positions": 4887,
+            "owners": 4887,
+            "usd": 8441.077652004551,
             "unpriced": 0,
-            "ownersMin10": 72
+            "ownersMin10": 80
           },
           "ge180": {
-            "positions": 4821,
-            "owners": 4821,
-            "usd": 7146.364202055806,
+            "positions": 4822,
+            "owners": 4822,
+            "usd": 7667.429967766666,
             "unpriced": 0,
-            "ownersMin10": 61
+            "ownersMin10": 64
           }
         },
         "agedEstimated": {
@@ -2022,11 +2025,11 @@
         },
         "byAgeBasis": {
           "onchain_maturity": {
-            "positions": 4912,
-            "owners": 4912,
-            "usd": 8323.002663195053,
+            "positions": 4915,
+            "owners": 4915,
+            "usd": 9015.687306364613,
             "unpriced": 0,
-            "ownersMin10": 84
+            "ownersMin10": 91
           },
           "protocol_closure": {
             "positions": 0,
@@ -2051,13 +2054,13 @@
           }
         },
         "headline": {
-          "positions": 4883,
-          "owners": 4883,
-          "usd": 7764.874893107557,
+          "positions": 4887,
+          "owners": 4887,
+          "usd": 8441.077652004551,
           "unpriced": 0,
-          "ownersMin10": 72
+          "ownersMin10": 80
         },
-        "headlineTopOwnerShare": 0.3510601567970278,
+        "headlineTopOwnerShare": 0.34647878241119284,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -2069,19 +2072,19 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 4523
+          "positions": 4514
         },
         {
           "upTo": 10,
-          "positions": 305
+          "positions": 310
         },
         {
           "upTo": 100,
-          "positions": 75
+          "positions": 81
         },
         {
           "upTo": 1000,
-          "positions": 8
+          "positions": 9
         },
         {
           "upTo": 10000,
@@ -2124,29 +2127,29 @@
           "pages": 1,
           "newCandidates": 0,
           "candidates": 4960,
-          "start": "2026-11-23T13:00:54.694Z",
-          "end": "2026-11-23T13:00:55.127Z",
+          "start": "2026-11-30T14:02:59.750Z",
+          "end": "2026-11-30T14:02:59.976Z",
           "cursor": "{\"0x3c4a58b4a8dffe6d14448072efcdd5a0e0089a22c6837b94f1d7e8bb1552137f::farming_vesting::start_vesting\":\"7884861112\"}"
         },
         "verification": {
-          "read": 3221,
+          "read": 3765,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:00:55.361Z",
-          "ledgerFrom": "8184844356",
-          "end": "2026-11-23T13:01:29.242Z",
-          "ledgerTo": "8184850696"
+          "start": "2026-11-30T14:03:00.274Z",
+          "ledgerFrom": "8288808258",
+          "end": "2026-11-30T14:03:47.764Z",
+          "ledgerTo": "8288817340"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184843763",
-          "timestamp": "2026-11-23T13:00:52.087422Z"
+          "version": "8288807723",
+          "timestamp": "2026-11-30T14:02:57.546413Z"
         },
         "watermarkAfter": {
-          "version": "8184844001",
-          "timestamp": "2026-11-23T13:00:53.331847Z"
+          "version": "8288807931",
+          "timestamp": "2026-11-30T14:02:58.716582Z"
         },
         "sanity": {
           "check": "none",
@@ -2155,20 +2158,20 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:01:29.242Z",
+      "lastSuccessAt": "2026-11-30T14:03:47.764Z",
       "totals": {
         "face": {
-          "positions": 3677,
-          "owners": 2645,
-          "usd": 3294.979754710314,
+          "positions": 3678,
+          "owners": 2646,
+          "usd": 3535.1954587448263,
           "unpriced": 0,
           "ownersMin10": 12
         },
         "byStatus": {
           "recoverable": {
-            "positions": 3677,
-            "owners": 2645,
-            "usd": 3294.979754710314,
+            "positions": 3678,
+            "owners": 2646,
+            "usd": 3535.1954587448263,
             "unpriced": 0,
             "ownersMin10": 12
           },
@@ -2203,9 +2206,9 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 3677,
-            "owners": 2645,
-            "usd": 3294.979754710314,
+            "positions": 3678,
+            "owners": 2646,
+            "usd": 3535.1954587448263,
             "unpriced": 0,
             "ownersMin10": 12
           },
@@ -2242,21 +2245,21 @@
           "ge30": {
             "positions": 3675,
             "owners": 2643,
-            "usd": 3294.7930764026614,
+            "usd": 3534.977708157722,
             "unpriced": 0,
             "ownersMin10": 12
           },
           "ge90": {
             "positions": 3672,
             "owners": 2641,
-            "usd": 3294.706557036281,
+            "usd": 3534.8848816814043,
             "unpriced": 0,
             "ownersMin10": 12
           },
           "ge180": {
             "positions": 3672,
             "owners": 2641,
-            "usd": 3294.706557036281,
+            "usd": 3534.8848816814043,
             "unpriced": 0,
             "ownersMin10": 12
           }
@@ -2286,9 +2289,9 @@
         },
         "byAgeBasis": {
           "onchain_maturity": {
-            "positions": 3677,
-            "owners": 2645,
-            "usd": 3294.979754710314,
+            "positions": 3678,
+            "owners": 2646,
+            "usd": 3535.1954587448263,
             "unpriced": 0,
             "ownersMin10": 12
           },
@@ -2317,11 +2320,11 @@
         "headline": {
           "positions": 3672,
           "owners": 2641,
-          "usd": 3294.706557036281,
+          "usd": 3534.8848816814043,
           "unpriced": 0,
           "ownersMin10": 12
         },
-        "headlineTopOwnerShare": 0.5851281849678974,
+        "headlineTopOwnerShare": 0.5851281849678975,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -2333,11 +2336,11 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 3604
+          "positions": 3603
         },
         {
           "upTo": 10,
-          "positions": 52
+          "positions": 54
         },
         {
           "upTo": 100,
@@ -2388,17 +2391,17 @@
           "pages": 1,
           "newCandidates": 0,
           "candidates": 1,
-          "start": "2026-11-23T13:01:29.365Z",
-          "end": "2026-11-23T13:01:29.527Z"
+          "start": "2026-11-30T14:03:47.892Z",
+          "end": "2026-11-30T14:03:48.112Z"
         },
         "verification": {
           "read": 0,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:01:29.576Z",
-          "ledgerFrom": "8184850745",
-          "end": "2026-11-23T13:01:29.576Z",
-          "ledgerTo": "8184850747"
+          "start": "2026-11-30T14:03:48.165Z",
+          "ledgerFrom": "8288817401",
+          "end": "2026-11-30T14:03:48.165Z",
+          "ledgerTo": "8288817417"
         },
         "completeness": "complete",
         "degradedReasons": [],
@@ -2410,7 +2413,7 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:01:29.576Z",
+      "lastSuccessAt": "2026-11-30T14:03:48.165Z",
       "totals": {
         "face": {
           "positions": 0,
@@ -2642,46 +2645,48 @@
         "scope": "primary stores holding Kofi kAPT or stkAPT (current_fungible_asset_balances, amount > 0)",
         "enumeration": {
           "pages": 108,
-          "newCandidates": 6,
-          "candidates": 8100,
-          "start": "2026-11-23T13:01:29.854Z",
-          "end": "2026-11-23T13:02:22.171Z"
+          "newCandidates": 4,
+          "candidates": 8104,
+          "start": "2026-11-30T14:03:48.529Z",
+          "end": "2026-11-30T14:04:48.286Z"
         },
         "verification": {
-          "read": 8100,
+          "read": 8104,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:02:22.452Z",
-          "ledgerFrom": "8184860307",
-          "end": "2026-11-23T13:02:39.385Z",
-          "ledgerTo": "8184863474"
+          "start": "2026-11-30T14:04:48.644Z",
+          "ledgerFrom": "8288828573",
+          "end": "2026-11-30T14:06:05.254Z",
+          "ledgerTo": "8288842234"
         },
-        "completeness": "complete",
-        "degradedReasons": [],
+        "completeness": "degraded",
+        "degradedReasons": [
+          "10706 positions without market evidence (no fresh Panora quote)"
+        ],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184850582",
-          "timestamp": "2026-11-23T13:01:28.449943Z"
+          "version": "8288817257",
+          "timestamp": "2026-11-30T14:03:47.09285Z"
         },
         "watermarkAfter": {
-          "version": "8184859986",
-          "timestamp": "2026-11-23T13:02:20.764552Z"
+          "version": "8288828339",
+          "timestamp": "2026-11-30T14:04:47.051842Z"
         },
         "sanity": {
           "check": "receipts found in user primary stores <= token supply",
           "ok": true,
-          "detail": "kAPT 0 of 8262902715794 supply (0.00%); stkAPT 0 of 4791191691874 supply (0.00%)"
+          "detail": "kAPT 7353387473762 of 8259633981066 supply (89.02%); stkAPT 4773510884683 of 4784340635729 supply (99.77%)"
         }
       },
       "ownerRules": 2,
       "lastSuccessAt": "2026-11-23T13:02:39.385Z",
       "totals": {
         "face": {
-          "positions": 0,
-          "owners": 0,
-          "usd": 0,
+          "positions": 10706,
+          "owners": 7605,
+          "usd": 47225.139349459816,
           "unpriced": 0,
-          "ownersMin10": 0
+          "ownersMin10": 60
         },
         "byStatus": {
           "recoverable": {
@@ -2706,18 +2711,18 @@
             "ownersMin10": 0
           },
           "contract_held": {
-            "positions": 0,
-            "owners": 0,
-            "usd": 0,
+            "positions": 46,
+            "owners": 37,
+            "usd": 23989.82786288044,
             "unpriced": 0,
-            "ownersMin10": 0
+            "ownersMin10": 11
           },
           "unknown": {
-            "positions": 0,
-            "owners": 0,
-            "usd": 0,
+            "positions": 10660,
+            "owners": 7568,
+            "usd": 22874.701357589838,
             "unpriced": 0,
-            "ownersMin10": 0
+            "ownersMin10": 48
           }
         },
         "faceByStatus": {
@@ -2743,18 +2748,18 @@
             "ownersMin10": 0
           },
           "contract_held": {
-            "positions": 0,
-            "owners": 0,
-            "usd": 0,
+            "positions": 46,
+            "owners": 37,
+            "usd": 24260.670758295684,
             "unpriced": 0,
-            "ownersMin10": 0
+            "ownersMin10": 11
           },
           "unknown": {
-            "positions": 0,
-            "owners": 0,
-            "usd": 0,
+            "positions": 10660,
+            "owners": 7568,
+            "usd": 22964.46859116412,
             "unpriced": 0,
-            "ownersMin10": 0
+            "ownersMin10": 49
           }
         },
         "aged": {
@@ -2908,51 +2913,51 @@
           "pages": 93,
           "newCandidates": 0,
           "candidates": 9132,
-          "start": "2026-11-23T13:02:39.888Z",
-          "end": "2026-11-23T13:03:06.263Z"
+          "start": "2026-11-30T14:06:05.841Z",
+          "end": "2026-11-30T14:06:37.188Z"
         },
         "verification": {
-          "read": 2275,
+          "read": 4516,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:03:06.685Z",
-          "ledgerFrom": "8184868598",
-          "end": "2026-11-23T13:03:21.475Z",
-          "ledgerTo": "8184871317"
+          "start": "2026-11-30T14:06:37.484Z",
+          "ledgerFrom": "8288848123",
+          "end": "2026-11-30T14:07:15.160Z",
+          "ledgerTo": "8288854698"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184863203",
-          "timestamp": "2026-11-23T13:02:37.720845Z"
+          "version": "8288842075",
+          "timestamp": "2026-11-30T14:06:04.29604Z"
         },
         "watermarkAfter": {
-          "version": "8184868332",
-          "timestamp": "2026-11-23T13:03:04.914811Z"
+          "version": "8288847877",
+          "timestamp": "2026-11-30T14:06:35.831209Z"
         },
         "sanity": {
           "check": "MKLP found in holder accounts <= MKLP supply",
           "ok": true,
-          "detail": "MKLP (lzUSDC) 442993054055 of 443459703816 supply (99.89%); MKLP (USDC) 14300821918 of 136543386280 supply (10.47%)"
+          "detail": "MKLP (lzUSDC) 442993054055 of 443459703816 supply (99.89%); MKLP (USDC) 14234502065 of 136477066427 supply (10.42%)"
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:03:21.475Z",
+      "lastSuccessAt": "2026-11-30T14:07:15.160Z",
       "totals": {
         "face": {
-          "positions": 9196,
-          "owners": 9131,
+          "positions": 9195,
+          "owners": 9130,
           "usd": 0,
-          "unpriced": 9196,
+          "unpriced": 9195,
           "ownersMin10": 0
         },
         "byStatus": {
           "recoverable": {
-            "positions": 4,
-            "owners": 4,
+            "positions": 3,
+            "owners": 3,
             "usd": 0,
-            "unpriced": 4,
+            "unpriced": 3,
             "ownersMin10": 0
           },
           "team_gated": {
@@ -2986,10 +2991,10 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 4,
-            "owners": 4,
+            "positions": 3,
+            "owners": 3,
             "usd": 0,
-            "unpriced": 4,
+            "unpriced": 3,
             "ownersMin10": 0
           },
           "team_gated": {
@@ -3023,24 +3028,24 @@
         },
         "aged": {
           "ge30": {
-            "positions": 4,
-            "owners": 4,
+            "positions": 3,
+            "owners": 3,
             "usd": 0,
-            "unpriced": 4,
+            "unpriced": 3,
             "ownersMin10": 0
           },
           "ge90": {
-            "positions": 4,
-            "owners": 4,
+            "positions": 3,
+            "owners": 3,
             "usd": 0,
-            "unpriced": 4,
+            "unpriced": 3,
             "ownersMin10": 0
           },
           "ge180": {
-            "positions": 4,
-            "owners": 4,
+            "positions": 3,
+            "owners": 3,
             "usd": 0,
-            "unpriced": 4,
+            "unpriced": 3,
             "ownersMin10": 0
           }
         },
@@ -3076,10 +3081,10 @@
             "ownersMin10": 0
           },
           "protocol_closure": {
-            "positions": 4,
-            "owners": 4,
+            "positions": 3,
+            "owners": 3,
             "usd": 0,
-            "unpriced": 4,
+            "unpriced": 3,
             "ownersMin10": 0
           },
           "position_interaction": {
@@ -3098,10 +3103,10 @@
           }
         },
         "headline": {
-          "positions": 4,
-          "owners": 4,
+          "positions": 3,
+          "owners": 3,
           "usd": 0,
-          "unpriced": 4,
+          "unpriced": 3,
           "ownersMin10": 0
         },
         "headlineTopOwnerShare": 0,
@@ -3180,9 +3185,9 @@
           {
             "asset": "0x5ae6789dd2fec1a9ec9cccfb3acaf12e93d432f0a3a42c92fe1a9d490b7bbc06::house_lp::MKLP<0x5ae6789dd2fec1a9ec9cccfb3acaf12e93d432f0a3a42c92fe1a9d490b7bbc06::fa_box::W_USDC>",
             "status": "recoverable",
-            "raw": "78216060",
-            "positions": 4,
-            "owners": 4,
+            "raw": "11896207",
+            "positions": 3,
+            "owners": 3,
             "symbol": "MKLP",
             "decimals": 6
           }
@@ -3218,28 +3223,28 @@
           "pages": 34,
           "newCandidates": 0,
           "candidates": 1366,
-          "start": "2026-11-23T13:03:22.049Z",
-          "end": "2026-11-23T13:04:10.142Z"
+          "start": "2026-11-30T14:07:15.734Z",
+          "end": "2026-11-30T14:08:07.915Z"
         },
         "verification": {
-          "read": 340,
+          "read": 678,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:04:10.537Z",
-          "ledgerFrom": "8184880137",
-          "end": "2026-11-23T13:04:14.884Z",
-          "ledgerTo": "8184881048"
+          "start": "2026-11-30T14:08:08.187Z",
+          "ledgerFrom": "8288864055",
+          "end": "2026-11-30T14:08:19.195Z",
+          "ledgerTo": "8288865800"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184871033",
-          "timestamp": "2026-11-23T13:03:19.733968Z"
+          "version": "8288854498",
+          "timestamp": "2026-11-30T14:07:13.907696Z"
         },
         "watermarkAfter": {
-          "version": "8184879783",
-          "timestamp": "2026-11-23T13:04:08.40187Z"
+          "version": "8288863794",
+          "timestamp": "2026-11-30T14:08:06.415927Z"
         },
         "sanity": {
           "check": "none",
@@ -3248,21 +3253,21 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:04:14.884Z",
+      "lastSuccessAt": "2026-11-30T14:08:19.195Z",
       "totals": {
         "face": {
-          "positions": 1366,
-          "owners": 1366,
+          "positions": 1365,
+          "owners": 1365,
           "usd": 0,
-          "unpriced": 1366,
+          "unpriced": 1365,
           "ownersMin10": 0
         },
         "byStatus": {
           "recoverable": {
-            "positions": 1340,
-            "owners": 1340,
+            "positions": 1339,
+            "owners": 1339,
             "usd": 0,
-            "unpriced": 1340,
+            "unpriced": 1339,
             "ownersMin10": 0
           },
           "team_gated": {
@@ -3296,10 +3301,10 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 1340,
-            "owners": 1340,
+            "positions": 1339,
+            "owners": 1339,
             "usd": 0,
-            "unpriced": 1340,
+            "unpriced": 1339,
             "ownersMin10": 0
           },
           "team_gated": {
@@ -3333,24 +3338,24 @@
         },
         "aged": {
           "ge30": {
-            "positions": 1340,
-            "owners": 1340,
+            "positions": 1339,
+            "owners": 1339,
             "usd": 0,
-            "unpriced": 1340,
+            "unpriced": 1339,
             "ownersMin10": 0
           },
           "ge90": {
-            "positions": 1340,
-            "owners": 1340,
+            "positions": 1339,
+            "owners": 1339,
             "usd": 0,
-            "unpriced": 1340,
+            "unpriced": 1339,
             "ownersMin10": 0
           },
           "ge180": {
-            "positions": 1340,
-            "owners": 1340,
+            "positions": 1339,
+            "owners": 1339,
             "usd": 0,
-            "unpriced": 1340,
+            "unpriced": 1339,
             "ownersMin10": 0
           }
         },
@@ -3386,10 +3391,10 @@
             "ownersMin10": 0
           },
           "protocol_closure": {
-            "positions": 1340,
-            "owners": 1340,
+            "positions": 1339,
+            "owners": 1339,
             "usd": 0,
-            "unpriced": 1340,
+            "unpriced": 1339,
             "ownersMin10": 0
           },
           "position_interaction": {
@@ -3408,10 +3413,10 @@
           }
         },
         "headline": {
-          "positions": 1340,
-          "owners": 1340,
+          "positions": 1339,
+          "owners": 1339,
           "usd": 0,
-          "unpriced": 1340,
+          "unpriced": 1339,
           "ownersMin10": 0
         },
         "headlineTopOwnerShare": 0,
@@ -3454,18 +3459,18 @@
           {
             "asset": "0x878370592f9129e14b76558689a4b570ad22678111df775befbfcbc9fb3d90ab",
             "status": "recoverable",
-            "raw": "565078531958",
-            "positions": 1305,
-            "owners": 1305,
+            "raw": "564483030712",
+            "positions": 1304,
+            "owners": 1304,
             "symbol": "MKL",
             "decimals": 6
           },
           {
             "asset": "0x03b5200e090d188c274e06b0d64b3f66638fb996fb0b350499975ff36b1f4595",
             "status": "recoverable",
-            "raw": "13155108511",
-            "positions": 91,
-            "owners": 91,
+            "raw": "13154392880",
+            "positions": 90,
+            "owners": 90,
             "symbol": "esMKL",
             "decimals": 6
           },
@@ -3518,29 +3523,29 @@
           "pages": 7,
           "newCandidates": 0,
           "candidates": 254920,
-          "start": "2026-11-23T13:04:15.157Z",
-          "end": "2026-11-23T13:04:55.597Z",
+          "start": "2026-11-30T14:08:19.485Z",
+          "end": "2026-11-30T14:09:03.246Z",
           "cursor": "{\"0xf22bede237a07e121b56d91a491eb7bcdfd1f5907926a9e58338f964a01b17fa::asset::USDC\":\"2788633039\",\"0xf22bede237a07e121b56d91a491eb7bcdfd1f5907926a9e58338f964a01b17fa::asset::USDT\":\"2961498958\",\"0xf22bede237a07e121b56d91a491eb7bcdfd1f5907926a9e58338f964a01b17fa::asset::WETH\":\"3200797351\",\"0xf22bede237a07e121b56d91a491eb7bcdfd1f5907926a9e58338f964a01b17fa::asset::WBTC\":\"177787947\",\"0xf22bede237a07e121b56d91a491eb7bcdfd1f5907926a9e58338f964a01b17fa::asset::USDD\":\"487355767\",\"0x159df6b7689437016108a019fd5bef736bac692b6d4a1f10c941f6fbb9a74ca6::oft::CakeOFT\":\"2909117505\",\"0x8b107b816356295ea62750020edea701bfc6d11575953d0e146c20d7b9409300::oft::BTCbOFT\":\"3265052214\"}"
         },
         "verification": {
-          "read": 65294,
+          "read": 125890,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:04:56.865Z",
-          "ledgerFrom": "8184887908",
-          "end": "2026-11-23T13:06:33.966Z",
-          "ledgerTo": "8184906242"
+          "start": "2026-11-30T14:09:04.673Z",
+          "ledgerFrom": "8288874267",
+          "end": "2026-11-30T14:12:27.919Z",
+          "ledgerTo": "8288913850"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184880829",
-          "timestamp": "2026-11-23T13:04:13.403981Z"
+          "version": "8288865457",
+          "timestamp": "2026-11-30T14:08:17.34266Z"
         },
         "watermarkAfter": {
-          "version": "8184887706",
-          "timestamp": "2026-11-23T13:04:54.356922Z"
+          "version": "8288873938",
+          "timestamp": "2026-11-30T14:09:01.797281Z"
         },
         "sanity": {
           "check": "none",
@@ -3549,22 +3554,22 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:06:33.966Z",
+      "lastSuccessAt": "2026-11-30T14:12:27.919Z",
       "totals": {
         "face": {
           "positions": 42756,
           "owners": 41461,
-          "usd": 229819.0593761873,
+          "usd": 226632.02220777696,
           "unpriced": 4,
-          "ownersMin10": 3183
+          "ownersMin10": 3086
         },
         "byStatus": {
           "recoverable": {
             "positions": 42755,
             "owners": 41460,
-            "usd": 229817.29087132393,
+            "usd": 226630.25378960368,
             "unpriced": 4,
-            "ownersMin10": 3183
+            "ownersMin10": 3086
           },
           "team_gated": {
             "positions": 0,
@@ -3583,7 +3588,7 @@
           "contract_held": {
             "positions": 1,
             "owners": 1,
-            "usd": 1.76850486339,
+            "usd": 1.7684181732759998,
             "unpriced": 0,
             "ownersMin10": 0
           },
@@ -3599,9 +3604,9 @@
           "recoverable": {
             "positions": 42755,
             "owners": 41460,
-            "usd": 229817.29087132393,
+            "usd": 226630.25378960368,
             "unpriced": 4,
-            "ownersMin10": 3183
+            "ownersMin10": 3086
           },
           "team_gated": {
             "positions": 0,
@@ -3620,7 +3625,7 @@
           "contract_held": {
             "positions": 1,
             "owners": 1,
-            "usd": 1.76850486339,
+            "usd": 1.7684181732759998,
             "unpriced": 0,
             "ownersMin10": 0
           },
@@ -3636,23 +3641,23 @@
           "ge30": {
             "positions": 42755,
             "owners": 41460,
-            "usd": 229817.29087132393,
+            "usd": 226630.25378960368,
             "unpriced": 4,
-            "ownersMin10": 3183
+            "ownersMin10": 3086
           },
           "ge90": {
             "positions": 42755,
             "owners": 41460,
-            "usd": 229817.29087132393,
+            "usd": 226630.25378960368,
             "unpriced": 4,
-            "ownersMin10": 3183
+            "ownersMin10": 3086
           },
           "ge180": {
             "positions": 42755,
             "owners": 41460,
-            "usd": 229817.29087132393,
+            "usd": 226630.25378960368,
             "unpriced": 4,
-            "ownersMin10": 3183
+            "ownersMin10": 3086
           }
         },
         "agedEstimated": {
@@ -3682,9 +3687,9 @@
           "onchain_maturity": {
             "positions": 42755,
             "owners": 41460,
-            "usd": 229817.29087132393,
+            "usd": 226630.25378960368,
             "unpriced": 4,
-            "ownersMin10": 3183
+            "ownersMin10": 3086
           },
           "protocol_closure": {
             "positions": 0,
@@ -3711,15 +3716,15 @@
         "headline": {
           "positions": 42755,
           "owners": 41460,
-          "usd": 229817.29087132393,
+          "usd": 226630.25378960368,
           "unpriced": 4,
-          "ownersMin10": 3183
+          "ownersMin10": 3086
         },
-        "headlineTopOwnerShare": 0.00869921489553791,
+        "headlineTopOwnerShare": 0.008821117068756129,
         "unverified": {
           "positions": 215187,
           "owners": 206898,
-          "usd": 28420.794508607178,
+          "usd": 28085.93569998635,
           "unpriced": 4,
           "ownersMin10": 0
         }
@@ -3727,19 +3732,19 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 222807
+          "positions": 223383
         },
         {
           "upTo": 10,
-          "positions": 31970
+          "positions": 31490
         },
         {
           "upTo": 100,
-          "positions": 2890
+          "positions": 2800
         },
         {
           "upTo": 1000,
-          "positions": 254
+          "positions": 248
         },
         {
           "upTo": 10000,
@@ -3792,29 +3797,29 @@
           "pages": 3,
           "newCandidates": 0,
           "candidates": 15423,
-          "start": "2026-11-23T13:06:39.775Z",
-          "end": "2026-11-23T13:06:40.371Z",
+          "start": "2026-11-30T14:12:33.932Z",
+          "end": "2026-11-30T14:12:34.573Z",
           "cursor": "{\"0xfd1d8a523f1be89277ac0787ae3469312667e3d0b3f75a5f01bfc95530a2dc91::smart_chef::deposit\":\"444364208\",\"0xfd1d8a523f1be89277ac0787ae3469312667e3d0b3f75a5f01bfc95530a2dc91::smart_chef::withdraw\":\"8037557122\",\"0xfd1d8a523f1be89277ac0787ae3469312667e3d0b3f75a5f01bfc95530a2dc91::smart_chef::emergency_withdraw\":\"109882707\"}"
         },
         "verification": {
-          "read": 3794,
+          "read": 7737,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:06:40.664Z",
-          "ledgerFrom": "8184907331",
-          "end": "2026-11-23T13:07:01.160Z",
-          "ledgerTo": "8184910614"
+          "start": "2026-11-30T14:12:34.950Z",
+          "ledgerFrom": "8288915135",
+          "end": "2026-11-30T14:13:30.723Z",
+          "ledgerTo": "8288925746"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184906984",
-          "timestamp": "2026-11-23T13:06:37.964825Z"
+          "version": "8288914554",
+          "timestamp": "2026-11-30T14:12:31.84073Z"
         },
         "watermarkAfter": {
-          "version": "8184907144",
-          "timestamp": "2026-11-23T13:06:38.835988Z"
+          "version": "8288914820",
+          "timestamp": "2026-11-30T14:12:32.962731Z"
         },
         "sanity": {
           "check": "stake found per pool <= pool total_staked_token",
@@ -3823,12 +3828,12 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:07:01.160Z",
+      "lastSuccessAt": "2026-11-30T14:13:30.723Z",
       "totals": {
         "face": {
           "positions": 7673,
           "owners": 3780,
-          "usd": 92326.30565535283,
+          "usd": 91726.78419005827,
           "unpriced": 3830,
           "ownersMin10": 343
         },
@@ -3836,7 +3841,7 @@
           "recoverable": {
             "positions": 7673,
             "owners": 3780,
-            "usd": 92326.30565535283,
+            "usd": 91726.78419005827,
             "unpriced": 3830,
             "ownersMin10": 343
           },
@@ -3873,7 +3878,7 @@
           "recoverable": {
             "positions": 7673,
             "owners": 3780,
-            "usd": 92326.30565535283,
+            "usd": 91726.78419005827,
             "unpriced": 3830,
             "ownersMin10": 343
           },
@@ -3910,21 +3915,21 @@
           "ge30": {
             "positions": 7673,
             "owners": 3780,
-            "usd": 92326.30565535283,
+            "usd": 91726.78419005827,
             "unpriced": 3830,
             "ownersMin10": 343
           },
           "ge90": {
             "positions": 7673,
             "owners": 3780,
-            "usd": 92326.30565535283,
+            "usd": 91726.78419005827,
             "unpriced": 3830,
             "ownersMin10": 343
           },
           "ge180": {
             "positions": 7673,
             "owners": 3780,
-            "usd": 92326.30565535283,
+            "usd": 91726.78419005827,
             "unpriced": 3830,
             "ownersMin10": 343
           }
@@ -3956,7 +3961,7 @@
           "onchain_maturity": {
             "positions": 7673,
             "owners": 3780,
-            "usd": 92326.30565535283,
+            "usd": 91726.78419005827,
             "unpriced": 3830,
             "ownersMin10": 343
           },
@@ -3985,11 +3990,11 @@
         "headline": {
           "positions": 7673,
           "owners": 3780,
-          "usd": 92326.30565535283,
+          "usd": 91726.78419005827,
           "unpriced": 3830,
           "ownersMin10": 343
         },
-        "headlineTopOwnerShare": 0.28458864257043565,
+        "headlineTopOwnerShare": 0.2845886425704359,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -4102,29 +4107,29 @@
           "pages": 3,
           "newCandidates": 0,
           "candidates": 14268,
-          "start": "2026-11-23T13:07:02.372Z",
-          "end": "2026-11-23T13:07:02.937Z",
+          "start": "2026-11-30T14:13:31.647Z",
+          "end": "2026-11-30T14:13:32.360Z",
           "cursor": "{\"0x7968a225eba6c99f5f1070aeec1b405757dee939eabcfda43ba91588bf5fccf3::masterchef::deposit\":\"7751290709\",\"0x7968a225eba6c99f5f1070aeec1b405757dee939eabcfda43ba91588bf5fccf3::masterchef::withdraw\":\"7855796662\",\"0x7968a225eba6c99f5f1070aeec1b405757dee939eabcfda43ba91588bf5fccf3::masterchef::emergency_withdraw\":\"7343567412\"}"
         },
         "verification": {
-          "read": 1343,
+          "read": 2786,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:07:03.201Z",
-          "ledgerFrom": "8184911150",
-          "end": "2026-11-23T13:07:25.676Z",
-          "ledgerTo": "8184914902"
+          "start": "2026-11-30T14:13:32.645Z",
+          "ledgerFrom": "8288926625",
+          "end": "2026-11-30T14:14:36.296Z",
+          "ledgerTo": "8288938553"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184910661",
-          "timestamp": "2026-11-23T13:07:01.121471Z"
+          "version": "8288925574",
+          "timestamp": "2026-11-30T14:13:29.480526Z"
         },
         "watermarkAfter": {
-          "version": "8184910661",
-          "timestamp": "2026-11-23T13:07:01.121471Z"
+          "version": "8288925624",
+          "timestamp": "2026-11-30T14:13:29.906725Z"
         },
         "sanity": {
           "check": "pending CAKE found <= CAKE held by MasterChef",
@@ -4133,22 +4138,22 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:07:25.676Z",
+      "lastSuccessAt": "2026-11-30T14:14:36.296Z",
       "totals": {
         "face": {
           "positions": 13122,
           "owners": 5579,
-          "usd": 10562.559295020712,
+          "usd": 10474.33171717604,
           "unpriced": 0,
-          "ownersMin10": 122
+          "ownersMin10": 121
         },
         "byStatus": {
           "recoverable": {
             "positions": 13122,
             "owners": 5579,
-            "usd": 10562.559295020712,
+            "usd": 10474.33171717604,
             "unpriced": 0,
-            "ownersMin10": 122
+            "ownersMin10": 121
           },
           "team_gated": {
             "positions": 0,
@@ -4183,9 +4188,9 @@
           "recoverable": {
             "positions": 13122,
             "owners": 5579,
-            "usd": 10562.559295020712,
+            "usd": 10474.33171717604,
             "unpriced": 0,
-            "ownersMin10": 122
+            "ownersMin10": 121
           },
           "team_gated": {
             "positions": 0,
@@ -4220,23 +4225,23 @@
           "ge30": {
             "positions": 13122,
             "owners": 5579,
-            "usd": 10562.559295020712,
+            "usd": 10474.33171717604,
             "unpriced": 0,
-            "ownersMin10": 122
+            "ownersMin10": 121
           },
           "ge90": {
             "positions": 13122,
             "owners": 5579,
-            "usd": 10562.559295020712,
+            "usd": 10474.33171717604,
             "unpriced": 0,
-            "ownersMin10": 122
+            "ownersMin10": 121
           },
           "ge180": {
             "positions": 13122,
             "owners": 5579,
-            "usd": 10562.559295020712,
+            "usd": 10474.33171717604,
             "unpriced": 0,
-            "ownersMin10": 122
+            "ownersMin10": 121
           }
         },
         "agedEstimated": {
@@ -4266,9 +4271,9 @@
           "onchain_maturity": {
             "positions": 13122,
             "owners": 5579,
-            "usd": 10562.559295020712,
+            "usd": 10474.33171717604,
             "unpriced": 0,
-            "ownersMin10": 122
+            "ownersMin10": 121
           },
           "protocol_closure": {
             "positions": 0,
@@ -4295,11 +4300,11 @@
         "headline": {
           "positions": 13122,
           "owners": 5579,
-          "usd": 10562.559295020712,
+          "usd": 10474.33171717604,
           "unpriced": 0,
-          "ownersMin10": 122
+          "ownersMin10": 121
         },
-        "headlineTopOwnerShare": 0.060971994397371596,
+        "headlineTopOwnerShare": 0.06105063000229473,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -4311,11 +4316,11 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 12431
+          "positions": 12432
         },
         {
           "upTo": 10,
-          "positions": 549
+          "positions": 548
         },
         {
           "upTo": 100,
@@ -4369,29 +4374,29 @@
           "pages": 4,
           "newCandidates": 0,
           "candidates": 67291,
-          "start": "2026-11-23T13:07:26.291Z",
-          "end": "2026-11-23T13:08:12.997Z",
+          "start": "2026-11-30T14:14:37.050Z",
+          "end": "2026-11-30T14:15:33.498Z",
           "cursor": "{\"c\":\"6198900992\",\"a\":\"4947284225\",\"b\":\"1645629583\"}"
         },
         "verification": {
-          "read": 16706,
+          "read": 33807,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:08:13.612Z",
-          "ledgerFrom": "8184922811",
-          "end": "2026-11-23T13:08:35.366Z",
-          "ledgerTo": "8184926461"
+          "start": "2026-11-30T14:15:34.143Z",
+          "ledgerFrom": "8288949828",
+          "end": "2026-11-30T14:16:22.081Z",
+          "ledgerTo": "8288959640"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184914682",
-          "timestamp": "2026-11-23T13:07:24.154225Z"
+          "version": "8288938505",
+          "timestamp": "2026-11-30T14:14:35.75777Z"
         },
         "watermarkAfter": {
-          "version": "8184922541",
-          "timestamp": "2026-11-23T13:08:11.447332Z"
+          "version": "8288949332",
+          "timestamp": "2026-11-30T14:15:31.684218Z"
         },
         "sanity": {
           "check": "none",
@@ -4400,12 +4405,12 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:08:35.366Z",
+      "lastSuccessAt": "2026-11-30T14:16:22.081Z",
       "totals": {
         "face": {
           "positions": 4784,
           "owners": 1742,
-          "usd": 1949.652876431387,
+          "usd": 1918.4075676229388,
           "unpriced": 0,
           "ownersMin10": 37
         },
@@ -4413,7 +4418,7 @@
           "recoverable": {
             "positions": 4784,
             "owners": 1742,
-            "usd": 1949.652876431387,
+            "usd": 1918.4075676229388,
             "unpriced": 0,
             "ownersMin10": 37
           },
@@ -4450,7 +4455,7 @@
           "recoverable": {
             "positions": 4784,
             "owners": 1742,
-            "usd": 1949.652876431387,
+            "usd": 1918.4075676229388,
             "unpriced": 0,
             "ownersMin10": 37
           },
@@ -4487,21 +4492,21 @@
           "ge30": {
             "positions": 4783,
             "owners": 1742,
-            "usd": 1949.576849650915,
+            "usd": 1918.3327592543503,
             "unpriced": 0,
             "ownersMin10": 37
           },
           "ge90": {
             "positions": 4783,
             "owners": 1742,
-            "usd": 1949.576849650915,
+            "usd": 1918.3327592543503,
             "unpriced": 0,
             "ownersMin10": 37
           },
           "ge180": {
             "positions": 4783,
             "owners": 1742,
-            "usd": 1949.576849650915,
+            "usd": 1918.3327592543503,
             "unpriced": 0,
             "ownersMin10": 37
           }
@@ -4533,14 +4538,14 @@
           "onchain_maturity": {
             "positions": 4171,
             "owners": 1738,
-            "usd": 1945.2143701966002,
+            "usd": 1914.040193280216,
             "unpriced": 0,
             "ownersMin10": 37
           },
           "protocol_closure": {
             "positions": 612,
             "owners": 26,
-            "usd": 4.3624794543113445,
+            "usd": 4.2925659741385225,
             "unpriced": 0,
             "ownersMin10": 0
           },
@@ -4554,7 +4559,7 @@
           "unknown": {
             "positions": 1,
             "owners": 1,
-            "usd": 0.07602678047207,
+            "usd": 0.07480836858846,
             "unpriced": 0,
             "ownersMin10": 0
           }
@@ -4562,15 +4567,15 @@
         "headline": {
           "positions": 4783,
           "owners": 1742,
-          "usd": 1949.576849650915,
+          "usd": 1918.3327592543503,
           "unpriced": 0,
           "ownersMin10": 37
         },
-        "headlineTopOwnerShare": 0.026894109872811094,
+        "headlineTopOwnerShare": 0.026894109872811024,
         "unverified": {
           "positions": 205778,
           "owners": 64460,
-          "usd": 383.10109867755943,
+          "usd": 376.96148670949265,
           "unpriced": 0,
           "ownersMin10": 0
         }
@@ -4582,11 +4587,11 @@
         },
         {
           "upTo": 10,
-          "positions": 276
+          "positions": 277
         },
         {
           "upTo": 100,
-          "positions": 27
+          "positions": 26
         },
         {
           "upTo": 1000,
@@ -4631,56 +4636,56 @@
         "processor": "user_transaction_processor",
         "scope": "senders of 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::supply, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw_all, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::supply_fa, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw_fa, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw_all_fa, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::borrow from version 7694000000, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::borrow_fa from version 7694000000, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay from version 7694000000, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay_all from version 7694000000, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay_fa from version 7694000000, 0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay_all_fa from version 7694000000 entry calls (calls made by other contracts excluded)",
         "enumeration": {
-          "pages": 18,
+          "pages": 14,
           "newCandidates": 3,
-          "candidates": 129687,
-          "start": "2026-11-23T13:08:39.107Z",
-          "end": "2026-11-23T13:08:42.768Z",
-          "cursor": "{\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::supply\":\"8184368305\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw\":\"8183484254\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw_all\":\"8174444668\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::supply_fa\":\"8182498098\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw_fa\":\"8181992163\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw_all_fa\":\"8183393003\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::borrow\":\"8147533677\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::borrow_fa\":\"8184613847\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay\":\"8174445544\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay_all\":\"7976298771\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay_fa\":\"8182533908\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay_all_fa\":\"8181998514\"}"
+          "candidates": 129690,
+          "start": "2026-11-30T14:16:25.822Z",
+          "end": "2026-11-30T14:16:28.734Z",
+          "cursor": "{\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::supply\":\"8287288045\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw\":\"8283201991\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw_all\":\"8283203891\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::supply_fa\":\"8286133496\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw_fa\":\"8285838104\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::withdraw_all_fa\":\"8286599107\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::borrow\":\"8287300801\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::borrow_fa\":\"8286130598\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay\":\"8259518022\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay_all\":\"8247673456\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay_fa\":\"8286404779\",\"0xc6bc659f1649553c1a3fa05d9727433dc03843baac29473c817d06d39e7621ba::scripts::repay_all_fa\":\"8286116108\"}"
         },
         "verification": {
-          "read": 10229,
+          "read": 20789,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:08:43.530Z",
-          "ledgerFrom": "8184927747",
-          "end": "2026-11-23T13:10:43.138Z",
-          "ledgerTo": "8184947554"
+          "start": "2026-11-30T14:16:29.588Z",
+          "ledgerFrom": "8288961197",
+          "end": "2026-11-30T14:21:45.061Z",
+          "ledgerTo": "8289018240"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184926845",
-          "timestamp": "2026-11-23T13:08:37.743893Z"
+          "version": "8288960253",
+          "timestamp": "2026-11-30T14:16:24.763989Z"
         },
         "watermarkAfter": {
-          "version": "8184927583",
-          "timestamp": "2026-11-23T13:08:41.83537Z"
+          "version": "8288960898",
+          "timestamp": "2026-11-30T14:16:27.646268Z"
         },
         "sanity": {
           "check": "supply found per market <= market supply (shares x exchange rate); coverage shown",
           "ok": true,
-          "detail": "lzUSDT 92.52% of supply found; lzUSDC 89.78% of supply found; MOD 29.61% of supply found; THL 11.56% of supply found; sthAPT 81.72% of supply found; whUSDC 92.96% of supply found; whWETH 91.86% of supply found; CAKE 96.91% of supply found; stAPT 77.76% of supply found; aBTC 95.52% of supply found; STONE 31.00% of supply found; truAPT 17.34% of supply found; SBTC 0.00% of supply found; thLPT-1 23.07% of supply found; thLPT-2 98.09% of supply found; thLPT-3 95.39% of supply found; kAPT 97.03% of supply found; stkAPT 98.00% of supply found; amAPT 54.62% of supply found; gstAPT 98.14% of supply found; sYUSD 99.99% of supply found"
+          "detail": "lzUSDT 92.52% of supply found; lzUSDC 88.85% of supply found; MOD 29.64% of supply found; THL 11.56% of supply found; sthAPT 81.70% of supply found; whUSDC 93.04% of supply found; whWETH 92.07% of supply found; CAKE 96.91% of supply found; stAPT 77.79% of supply found; aBTC 95.52% of supply found; STONE 31.00% of supply found; truAPT 17.34% of supply found; SBTC 0.00% of supply found; thLPT-1 23.07% of supply found; thLPT-2 98.09% of supply found; thLPT-3 95.39% of supply found; kAPT 97.03% of supply found; stkAPT 98.00% of supply found; amAPT 54.62% of supply found; gstAPT 98.00% of supply found; sYUSD 99.99% of supply found"
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:10:43.138Z",
+      "lastSuccessAt": "2026-11-30T14:21:45.061Z",
       "totals": {
         "face": {
           "positions": 32994,
-          "owners": 32019,
-          "usd": 98005.39984746334,
+          "owners": 32018,
+          "usd": 92093.30850147283,
           "unpriced": 180,
-          "ownersMin10": 491
+          "ownersMin10": 490
         },
         "byStatus": {
           "recoverable": {
             "positions": 32984,
-            "owners": 32016,
-            "usd": 92406.71640846953,
+            "owners": 32015,
+            "usd": 86918.04192390796,
             "unpriced": 177,
-            "ownersMin10": 481
+            "ownersMin10": 477
           },
           "team_gated": {
             "positions": 0,
@@ -4692,7 +4697,7 @@
           "blocked": {
             "positions": 10,
             "owners": 3,
-            "usd": 100.31826674936626,
+            "usd": 99.15905214175133,
             "unpriced": 3,
             "ownersMin10": 1
           },
@@ -4714,10 +4719,10 @@
         "faceByStatus": {
           "recoverable": {
             "positions": 32984,
-            "owners": 32016,
-            "usd": 97896.87638800708,
+            "owners": 32015,
+            "usd": 91985.8960249654,
             "unpriced": 177,
-            "ownersMin10": 490
+            "ownersMin10": 489
           },
           "team_gated": {
             "positions": 0,
@@ -4729,7 +4734,7 @@
           "blocked": {
             "positions": 10,
             "owners": 3,
-            "usd": 108.5234594562633,
+            "usd": 107.41247650741683,
             "unpriced": 3,
             "ownersMin10": 1
           },
@@ -4751,24 +4756,24 @@
         "aged": {
           "ge30": {
             "positions": 32984,
-            "owners": 32016,
-            "usd": 92406.71640846953,
+            "owners": 32015,
+            "usd": 86918.04192390796,
             "unpriced": 177,
-            "ownersMin10": 481
+            "ownersMin10": 477
           },
           "ge90": {
             "positions": 32984,
-            "owners": 32016,
-            "usd": 92406.71640846953,
+            "owners": 32015,
+            "usd": 86918.04192390796,
             "unpriced": 177,
-            "ownersMin10": 481
+            "ownersMin10": 477
           },
           "ge180": {
             "positions": 32984,
-            "owners": 32016,
-            "usd": 92406.71640846953,
+            "owners": 32015,
+            "usd": 86918.04192390796,
             "unpriced": 177,
-            "ownersMin10": 481
+            "ownersMin10": 477
           }
         },
         "agedEstimated": {
@@ -4804,10 +4809,10 @@
           },
           "protocol_closure": {
             "positions": 32984,
-            "owners": 32016,
-            "usd": 92406.71640846953,
+            "owners": 32015,
+            "usd": 86918.04192390796,
             "unpriced": 177,
-            "ownersMin10": 481
+            "ownersMin10": 477
           },
           "position_interaction": {
             "positions": 0,
@@ -4826,12 +4831,12 @@
         },
         "headline": {
           "positions": 32984,
-          "owners": 32016,
-          "usd": 92406.71640846953,
+          "owners": 32015,
+          "usd": 86918.04192390796,
           "unpriced": 177,
-          "ownersMin10": 481
+          "ownersMin10": 477
         },
-        "headlineTopOwnerShare": 0.46862833820720895,
+        "headlineTopOwnerShare": 0.49820627755531377,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -4843,15 +4848,15 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 31604
+          "positions": 31608
         },
         {
           "upTo": 10,
-          "positions": 711
+          "positions": 712
         },
         {
           "upTo": 100,
-          "positions": 390
+          "positions": 386
         },
         {
           "upTo": 1000,
@@ -4859,7 +4864,7 @@
         },
         {
           "upTo": 10000,
-          "positions": 6
+          "positions": 5
         },
         {
           "upTo": null,
@@ -4934,7 +4939,7 @@
           {
             "asset": "0xcc8a89c8dce9693d354449f1f73e60e14e347417854f029db5bc8e7454008abb::coin::T",
             "status": "blocked",
-            "raw": "147627",
+            "raw": "148053",
             "positions": 2,
             "owners": 2,
             "symbol": "whWETH",
@@ -4998,17 +5003,17 @@
           "pages": 1,
           "newCandidates": 0,
           "candidates": 0,
-          "start": "2026-11-23T12:51:41.405Z",
-          "end": "2026-11-23T12:51:41.512Z"
+          "start": "2026-11-30T13:47:11.135Z",
+          "end": "2026-11-30T13:47:11.255Z"
         },
         "verification": {
           "read": 0,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T12:51:41.559Z",
-          "ledgerFrom": "8184748607",
-          "end": "2026-11-23T12:51:41.559Z",
-          "ledgerTo": "8184748610"
+          "start": "2026-11-30T13:47:11.308Z",
+          "ledgerFrom": "8288634108",
+          "end": "2026-11-30T13:47:11.308Z",
+          "ledgerTo": "8288634112"
         },
         "completeness": "complete",
         "degradedReasons": [],
@@ -5020,7 +5025,7 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T12:51:41.559Z",
+      "lastSuccessAt": "2026-11-30T13:47:11.308Z",
       "totals": {
         "face": {
           "positions": 0,
@@ -5253,29 +5258,29 @@
           "pages": 34,
           "newCandidates": 0,
           "candidates": 87901,
-          "start": "2026-11-23T13:10:45.889Z",
-          "end": "2026-11-23T13:10:51.486Z",
+          "start": "2026-11-30T14:21:47.689Z",
+          "end": "2026-11-30T14:21:53.636Z",
           "cursor": "{\"r\":\"{\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::user::register_market_account\\\":\\\"3318303401\\\",\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::user::register_market_account_generic_base\\\":\\\"0\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::deposit_and_register_base\\\":\\\"2907928415\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::deposit_and_register_quote\\\":\\\"2716851496\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::place_limit_order_user_entry\\\":\\\"0\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::place_market_order_user_entry\\\":\\\"0\\\"}\",\"c\":\"{\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::user::deposit_from_coinstore\\\":\\\"7696900000\\\",\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::user::withdraw_to_coinstore\\\":\\\"8123531540\\\",\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::market::place_limit_order_user_entry\\\":\\\"7696900000\\\",\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::market::place_market_order_user_entry\\\":\\\"7696900000\\\",\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::market::place_limit_order_passive_advance_user_entry\\\":\\\"7696900000\\\",\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::market::change_order_size_user\\\":\\\"7696900000\\\",\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::market::cancel_order_user\\\":\\\"7696900000\\\",\\\"0xc0deb00c405f84c85dc13442e305df75d1288100cdd82675695f6148c7ece51c::market::cancel_all_orders_user\\\":\\\"7696900000\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::place_limit_order_user_entry\\\":\\\"7696900000\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::place_market_order_user_entry\\\":\\\"7696900000\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::place_limit_order_user_entry_without_deposit\\\":\\\"7696900000\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::place_market_order_user_entry_without_deposit\\\":\\\"7696900000\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::cancel_all_orders\\\":\\\"7696900000\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::deposit_and_register_base\\\":\\\"7696900000\\\",\\\"0x9538c839fe490ccfaf32ad9f7491b5e84e610ff6edc110ff883f06ebde82463d::wrapper::deposit_and_register_quote\\\":\\\"7696900000\\\"}\",\"m\":{\"0x48b37a044e071cf1cc3d1014e0210e2c98dc175c4780706f5b95060a339d734e\":\"1:202914466315846549519:56\",\"0x12a05613314541bebc1155d54b45582d4310ff2aa2eb92e4f73f4edfe14b31ac\":\"7:1029313727950958361080505628:532,7:1029314797866476192703460540:1000,7:1029316605660486751435638652:2000\",\"0x101a374713470b9737a5c883dc494a747d09daf080d6892f34d828324942d694\":\"7:1052435670182939390369604892:2236\",\"0x4ec8b851f5abac123df3c2c0eeb5e9416f97ccd26fea478656c1a88a02b61f58\":\"7:903888707173476712289675024:4080\",\"0xe7ed3d401aaf54652767a0be85924422a8c9dcb13129f410f98f8f648d2536c5\":\"7:1048172203376742404771032800:762\",\"0x8c6d5c08a54f11d1c56b8eeab11b5a326d5ddc2bcce39ff690f06d2cec7f88d3\":\"7:820398042537885244642572952:3000\",\"0x7d4275e9831d8f6a39bd159f462ffa007dbff29788e5f8c11aa115cf2648aa10\":\"7:804312352563203819802999943:1180\",\"0x273575f5a2663939f223bc52ca938275aa7bfe4bc42051117dc3bd7ca1c7107f\":\"7:775784057027938884830379148:1268\",\"0x59779b8a9c52fa0ce67e56d2f9af58e23816bc4ce84ce51a5439a026002ffd28\":\"7:779752892490006208284999176:605\",\"0x28506a374c375eaae05c26bbe090db8782a1fe11fcadb814f5469f27baec62f0\":\"7:820433792336204043653234304:2000\",\"0xba8a44e25dfed4a1562c11004d8d55b9e91f87357ffc0a4294f137e6ce5e21f8\":\"7:765351445569925249497056848:3000,7:765352091209202480871132704:3000\",\"0x317c51a4870bfddaaf9d496a5e1e33a8a0fe0f7c3738ae5000c5a85770c326dd\":\"7:794995639997538308961879632:1000\",\"0xeac3e01fa5917502a8f50038a3abcd2d2803f3f484aaa54acd65602b7c8ccb68\":\"7:715308712425008381105818118:3300\",\"0x5bd5d55eefa9caf9fcd983e56f1b85871a516d0ab4b85a3c999f7de5059e4744\":\"7:771942817718833595461684768:500\",\"0x0f4fbf971388c4d99309d33a81d67a98bd9ebed23ae94f50acfc4c291e31ebb3\":\"7:733179087974367913524090352:500\",\"0x6c51cfac29a3439c23a22b330b064c716deb060c40e7b9da84689b015514b8d5\":\"7:1051051242037677271747158440:2078\",\"0x3f054d1a9b0204edf88c00ed2dd6a198d7aa250535e1c0401489d8752a182bd6\":\"7:719279890599226605469472856:981\",\"0x17364468af98ed8982dff22f55786c211e65c92f4037ad6219ec6b18142b4277\":\"7:825020667476955854642838992:6000\",\"0xc23d4a78e565b025c7d3b8caedbd5085f7328def42aa29a0ce9f91b65fff4dca\":\"7:824980103064785399215218944:6000\",\"0xf917612065baf2fe77afbfefea54706bb6de8afcdfda0364c06210b4e485b96b\":\"11:1127631018622829316800612:50000,11:1575444179726510048936936:10000,11:1575481071947848274149485:45656,11:1575499518692007883047021:272727,11:1575517966280386263646227:542838,11:1575536413868902083198986:1000000,11:1575683986555125147353600:7,11:1579908291088562434402559:12,11:1581015096436529815356392:5000,11:1581181117414891516339984:1000,11:1581199562751470083245132:9090,11:1581384030755097002658560:465,11:1581476264053347574631968:1500,11:1583726767956094017886680:1608,7:712931683424081016363417610:500000,7:712933970833575587677401216:500,7:712936221329315538271207425:4995129,8:418852029193193058805481572:910\",\"0xd408613f33ced6b045d0bb8399e3225c8c7c135f9123fb3bb9d2db888edb24c1\":\"7:824551806585790519150239000:5000\",\"0xeff8dd7e567bb77be56524b8552035bc5f0624a06c3a6355ebd07e067c3e1ac7\":\"7:824573186362171184016383256:5000\",\"0xf1ac91ac72292bb0296ff5bc39fa3d3adf365b7983b500aa8c72fd6ef5b15e29\":\"7:712443969958925066665512576:1000,7:712500933524891069060631040:500\",\"0xa404e9812c23c305148438bf2cd46c30bf51528f4c6d1d9e7867b9a074aaae76\":\"7:26182367756810193196810540:1000\",\"0x6039d08c263086fcef65c5d60328c86daeb2b4b594a1705b8e40779f5bfa6aaa\":\"7:26190871705829058063368492:1000\",\"0x20ff5d079096fd70ba6b82f097a5f5b78e8b49adefeb169c81f7bb727bc960b5\":\"7:26268735412563438756430124:520\",\"0x33fe62ad92a2734fb8da24ea725caabf6c8daa1a5aa5397b7eb1cb064d04018f\":\"7:26270930575107746336604460:700\",\"0xd40bd71539f3d4bc3df9e8bcc37770b884aebef816af8c13329ba25bf6ca29a2\":\"7:26269639310060929964572962:500\",\"0xf8b3064d20d19ab61691ba8f49007aad4360b035dd979692be36f62fb85cdc95\":\"7:21629342393262934534914298:1300\",\"0x4a4f202d8ddfb0332802ec8a858f3bfc2200bb74428f225d0f8067223ad7a5fe\":\"7:74386772181212800577699849:4000,7:74387399369664605439655946:6000,7:74388469282652529526571128:21000,7:74388875130302104709628015:15000,7:74389834358883949022806226:3000\",\"0xd32c69539556352ff6f054f0b6ce0ca2e5ac800f4006531382fa877b46b9f354\":\"7:22585713830616881812209764:1000,7:22589255603508623309799624:1000\",\"0xedd49d2166391f223b14e27b734081fd07ed933976d2e5ffc59e55685b423032\":\"7:149189463095563822022262984:1000\",\"0x9d525c7520e270948a6e13b5ebe759d794843424448528567c4ce385bcdf2a65\":\"7:152406888856667118943338696:1000\",\"0x96cbf16f7ebf99c42dec09dfa2a6b57d1b70eb8b8713dbfd97b4db55ec2a945f\":\"7:21403388223978131970588857:500\",\"0xee13ef7ee425cca28fd0c6c0a5f4666bd6e69ce82d37bd2d6aae4ff470538ea8\":\"7:26838094185991683723755670:1000\",\"0xb99edbafb10761b56d09c7658938128d244a695a99345e5a01ffe3a81c02fd46\":\"7:21418791250353738504732802:900\",\"0x35fb861fd7332488cf67b19afce393bb509fb011b4b6beec3bffa10bed19ea22\":\"7:27083583441206290642108546:1000\",\"0x088810c5a67364883052765a6173919420594b54c8f2cc9c3c959b491deeb44d\":\"7:49270128173292342688612472:1000\",\"0xd297b3b18cd83c9c714bb495c7a5d3d7d2136c1911de0acacb5013a96487d24e\":\"7:21418551449717671878197358:800\",\"0xa3b6c167215e45e25a620714e38d79bca8675ca417607ee5d4854ab7e5a29716\":\"7:19308336151272087523164260:1000\",\"0x64a961adfb24d18c7743d35e728aa3a0b7c2fe53974a3657ff9b1f24255212bb\":\"7:20240228768388073069215844:1000\",\"0x2b45d09abe8cd36e9a87ca5efa3f931569e9563b824ac313ba89d3c54b430b9f\":\"7:20756479348034753961918564:1000\",\"0xd2360c0bb0a31396d3fb71633c773f58440a1554011baab4a0b9dc48902e65bc\":\"7:21047384502077291029856356:1000\",\"0x70ac32fd08338d68c95ab72ff136fe25ef3a2d5c4b1b1aadc0eee369f0f01aa3\":\"7:21883759878379514028359780:1000\",\"0x7ae86fb029e32b793fb1e204fdc5e2906dd4769fbffe7a2186aa02bf9a3226a1\":\"7:22834136133057038717550692:1000\",\"0x53ac7f2d78517e632146fcf9471a0736a66e4246f5df26a71c9fd545c8b2dbbe\":\"7:24145312255072214167060580:500\",\"0x22c52346af9045478ed1cf1e9b0c7a1bc578b2e9eebcb0d692e63759a0468437\":\"7:24877039252243887742255204:500\",\"0xf102d7c98017780062b25e78449dd3b367fa9afa7526aebbd36c025d95620f00\":\"7:26830567896395306206494820:1000\",\"0x5c922996b154b8c7927232a38d145e2aa32ad8fa153c92dcbd4bbb0fff8e2b80\":\"7:28002784695303399402373220:500\",\"0x9fc03656303bb88a9660299a8ae7b7514c0f2892eab3f5bc4d840eeabe6f4f3a\":\"7:23097555652503574698524762:1000\",\"0xf37474f5518b37eb12a6f57ffe4154ed4abea2b1b2b785e67351b8db6415218d\":\"7:24771468534362837549580374:987\",\"0x86bd6bb9244914ccf0ab55096204a0ce5bce11395638bd5503725adb6d069261\":\"7:27087069886108804266852430:800\",\"0xc7eee90516119268e7f67fe57a6b63b60fa69c95749ef25b5a95368625995604\":\"7:27066612449465838403059777:1000\",\"0x291c39052df69d74d633f084fa038a634bc63d8bc94e3f5ec6d890e7af95cbcd\":\"7:26845306843924969000271922:1000\",\"0x9b8b1b216483839578d0d7a58adc7d219639efbe4c377448d977fef4f271ed18\":\"7:27075706677403874723102770:500\",\"0x4cffb06dbbe254111f87bcb94ac7823f9da2323b0db8304e7e2ab6ffb95c34ba\":\"7:23029985225443671978016808:1000\",\"0x5917979ee93eded668775cd8e4b23c6062d5fb5727ea793252bd6a27d0c47694\":\"7:23820372870457689844482080:1000\",\"0xdaf83dd35fae163bba4543a8b461ec23711e04a3e6253e5e0f5311daf70825ae\":\"7:105675844352244592087662618:8021\",\"0x6db38e7d00b92f7ef25132e31e66c0aa024723e9d71695b41098e9e4ba998603\":\"7:19855724833789719728881684:1000\",\"0x4cc4fb0575b39797b6059870e1f9fe866f41e4308f1b08c207957ef4b70459f9\":\"7:22998773322789829782536212:1000\",\"0x2c54cbb28c5c8f0b1f34857f6f1bf18bee32ae75ce2c982c93022d69493d7d39\":\"7:23785121129163817469607956:1000\",\"0x1a1051c5b516ae11cd71a27788215cc34855e508a53777426c3b11a3d99237d9\":\"7:23858465383600749207879700:1000\",\"0x10f4edef6f9550144c369e2b26bdf144ad87244d4d913ec46aff306e298fd7b4\":\"7:27051596782760130290647060:900\",\"0xfee9413a6fc149fc1e8cddf02c0f09d4de6551dce1c87ac38f8b13af3e9fc3e4\":\"7:23789769722885050399195149:1000\",\"0x0f6ce9642e821575a5d86f6e9a862714e4e93e68f05330199f755d75dc3e5c4e\":\"7:23187557302625361522065418:1000\",\"0x61d2739a5aae28b89403067c2595c8882924a39dca76540a2c25ec3f09d26d7a\":\"7:23230612003293425385340938:1000\",\"0x27e6a09f9fed02c38d0c2c3c841d96e93f1153a082c63f6cf982bfb413b75354\":\"7:23249815063873933690273802:1000\",\"0x6f5bd819741fbd1d1fdacc8f5c3f04c85302c21b8a9d3d20fc4ce38475763977\":\"7:24672354179862437300273162:1000\",\"0x372ad90a75c6199c59073d9e7f566ab974241c4c3f4e1dc48a2fbde3faad31e8\":\"7:24856526472694344873672714:1000\",\"0x7852c28525145ca208a8af87dbb6a2d04984052e89e2575bb54f962fdb283c47\":\"7:24869679001219011453124618:1000\",\"0xa1ef64b3e50a4f21bf056809570b7fd6f9519d3c46eb70baf1b8fb261a33648b\":\"7:26403986939548910055587850:1000\",\"0xcbe1beb9392845d869cde1cc5751643076af051166e550111844a9ef6cdf396d\":\"7:295679558792272169335259146:100000\",\"0x11341a740f94146d4cf4053dd5022c23da6a75f6164ccf4c61836c62e7bb524b\":\"7:14588736680716748097323017:24555\",\"0xd3aeb1459a57c4bc5d46835f2b303c0fe99597003d8067ce703c167bd958be02\":\"7:23198680699856707691479048:1000\",\"0x2e0719e65947ca028c11e99857b71e7ef2e41b74cb68410cd1eb8b7e6363607f\":\"7:20752033688060980157743111:567\",\"0xacb63d99549a497492c49cbb647704cd963b7ea24d05cf04dd6450f0b63b9266\":\"7:23153689085994852960698375:1000\",\"0xf2e805cf573b34561096a90eee9436f2667d1d066e478e0ddab45f77f6d1f2df\":\"7:21999402527954676622557190:535\",\"0x9f871d4e533b73f6416174aedb79fb756fe61df8ae47faa52d123c0b575c97b6\":\"7:23144668633771861847572486:1000\",\"0xfcecb02e10997e93ddf2554b025eb50525a30c3c4cb1ca8afb5e92eb31924524\":\"7:23136533623856166325977093:1000\",\"0xee7daf0bea0af072fbd2698d3a29948712adfb45e06614bb8def6c51458985b7\":\"7:45201311399720995010904069:1000000,8:16075230656719531955716196:100000,8:16075913187235413037678593:2000000,8:21301248594581824378765322:676000\",\"0x8ced32f894277926f8099dfd2e3f42fcad921a082fdaae032316446f64e32e0e\":\"7:48105013375214149779324929:100000\",\"0x6c0ae4686c77f749c31bfc31c407741ff3284e187a3c0ac3275aeaea8f1e97e2\":\"7:154120536048905376629784577:6000\",\"0xf285dbca58bf2791fcb227fec9df9736ab61605e10a52f104b77eb0529daa5c9\":\"7:713854315781864904468725761:500\",\"0xf5d2f42644324f0008ff91d1c08650293e4b39b168e9de40d1b246f755fdc0e5\":\"8:528184866751085376608262320:729,8:528187744446820054779288032:10,8:528188390080752095785835983:1\",\"0xbfef7267fcb130ff27f0ae41fa79057cb683f8ddca34a59a2b3bb2896f4b913d\":\"8:491626297689631313560197288:150\",\"0x5445e0b240620f98a86d662820b2b09c600a81bd2824fc206d1b5561ec7a6819\":\"8:13039431538187195312507932:2000,8:13039468431816105989797268:1300,8:22473945010102376929003268:160,8:22830871057525236547302265:112\",\"0x9b2a2325494b61d54e7e4fcc3550f89b37df554bb6cb8bd2b0116065a7407643\":\"8:22787226062595141098637460:10\",\"0xb3fc3d9a29c90c1e4805364ec6a2982b367978b632bea0ae3cc06a467dd75040\":\"8:16602844431560300560484000:10,8:16602936666406491705672876:12,8:16603047347996773740263552:21\",\"0x0e00d85f20d88035c333ab24761bc4e8874a1b5f420d499b52c77e0604aea99a\":\"8:22454575925306338532482960:120,8:22454612820342658453046944:15,8:22454668160997100636697368:12,8:22454741949239938380812272:19,8:22454815736638411324360252:10\",\"0xd87958d7dee2e6ec63be12a01029292f25212dbc4b832df7ebba722644e8b223\":\"8:479260485909288073945941222:16\",\"0x4bbb38467bff0094df050171f31ff5facab04870f9cba95f54daf41cfe43284f\":\"8:141570773328914927144927252:50,8:142015893265524678260163060:10\",\"0x15681daa0e0e76d1f6db5da8b403fde57a985f6e425bf2e9250eeecaa43936d6\":\"8:5206575069186364320776292:973\",\"0xbbe45a43acc9431d94747135f0891cb9662da71620a0c3d643dd9985400e382e\":\"9:6533633841931189720484034:1\",\"0x99a41771e3596f5a517ce03575912af04298447ab5a981439cca321510e2e290\":\"9:4024231011443040862611418:3\",\"0xfa02d03af2323e430d559a976ba75314f94ed915a1cb05fa5bcb5df163c8e6ef\":\"9:4026776662124525585967066:3\",\"0x3bd8b2f4417844070609c60263633aac93992c205ae474ca434c2bb64e56262d\":\"9:4028067934208637282559962:5\",\"0x60ab947775cfe29adc7b722f294190cc689560060b3108152f3efa6309b311da\":\"9:4047529249209974272305114:3\",\"0xcc4e6208d792e68236856d8d8e685385208700c1e590e418e116bbbd3b6ac963\":\"9:4047566142698138871277530:2\",\"0x624f4817355535f2c1defafab43744ac7628473dc3635fa7f8fb34bbeea72b75\":\"9:4023603819329733431142263:3\",\"0xb42657bf51ba5801aafa3d6c2b4199d36f5b68c65950e5d68791186067f83c7f\":\"9:3949244992141273442822006:1000\",\"0x82292c5772f0a3483faec47ce1ba5d8314762def001b3410ae175a172096860c\":\"9:3786692286456164276774772:1000\",\"0xa2dc9e4aec73d7bc0bd471e10975385bd7b35e5ca2d298f1d2d55a043f3c0f0e\":\"9:3722958782726921053538758:2000,9:3722977230456466419230480:2000,9:3734211297175014222079772:100\",\"0x6206d7a93bde20e7fcae5646fa4286b40e79dcaf27d6e06ff2a92b9f45ccf7bb\":\"11:1603667698722145423016502:1379\",\"0xd8d916d5efdee7659b2fbc6f696761100a3ad7e239bd2ece2a19815d4ea9ed31\":\"11:1597635611158371434971712:900\",\"0x032b2fadba14c5b327583f1ab011ffe7620b9d0ef585262897029e21e1b4731a\":\"11:1591400613209552800564928:99\",\"0x300b9d5a5af2096981c6e26994a198a70c0068ee492a0a4c46ab3fed3a0ebbd1\":\"11:1591013230598876843089954:401\",\"0x2824315dc6cebd7b7b1a6e3f7ae867b3a19e639e41c246012d18b69354606019\":\"11:1590552061293295122915472:218\",\"0xb7ef377e5884f50f2884b2031ae949831e3462e89031445ae2cff392409fc926\":\"11:493930019880858905496384:295\",\"0x111f5b9a5a543b57cefa44366bcacb32be6825f9dcc8a02930c948927eacf8d4\":\"11:456077301182395938543232:100\",\"0xf18ad5709d2401456f5c5164de26810a0826ab8e2217bdc98e20e30e047cc9cc\":\"11:1598004545758216078470720:24\",\"0xf45ec3fdd58f969f89331a60eb56083954c5683a3c2e0316460db598f43fca57\":\"11:1588117092342142772899968:8\",\"0x10e6c35438700cb994f0aaa5c5d543e3bd3b76ad88274cef6744ee6117d64d0f\":\"11:1589131662421552774798351:1\",\"0xad229c5c491baa75d3ed812ce47ed563c4255d0aa243022bd8c8a311f25eec97\":\"11:290978941159449135415396:413874\"}}"
         },
         "verification": {
-          "read": 9820,
+          "read": 19196,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:10:52.046Z",
-          "ledgerFrom": "8184948773",
-          "end": "2026-11-23T13:11:51.088Z",
-          "ledgerTo": "8184959842"
+          "start": "2026-11-30T14:21:54.268Z",
+          "ledgerFrom": "8289019746",
+          "end": "2026-11-30T14:24:23.966Z",
+          "ledgerTo": "8289045686"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184947775",
-          "timestamp": "2026-11-23T13:10:44.518384Z"
+          "version": "8289018316",
+          "timestamp": "2026-11-30T14:21:45.474403Z"
         },
         "watermarkAfter": {
-          "version": "8184948588",
-          "timestamp": "2026-11-23T13:10:50.286241Z"
+          "version": "8289019527",
+          "timestamp": "2026-11-30T14:21:52.516323Z"
         },
         "sanity": {
           "check": "none",
@@ -5284,22 +5289,22 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:11:51.088Z",
+      "lastSuccessAt": "2026-11-30T14:24:23.966Z",
       "totals": {
         "face": {
           "positions": 46501,
           "owners": 38389,
-          "usd": 140515.97603162393,
+          "usd": 140360.23004017328,
           "unpriced": 35,
-          "ownersMin10": 886
+          "ownersMin10": 885
         },
         "byStatus": {
           "recoverable": {
             "positions": 46501,
             "owners": 38389,
-            "usd": 140515.97603162393,
+            "usd": 140360.23004017328,
             "unpriced": 35,
-            "ownersMin10": 886
+            "ownersMin10": 885
           },
           "team_gated": {
             "positions": 0,
@@ -5334,9 +5339,9 @@
           "recoverable": {
             "positions": 46501,
             "owners": 38389,
-            "usd": 140515.97603162393,
+            "usd": 140360.23004017328,
             "unpriced": 35,
-            "ownersMin10": 886
+            "ownersMin10": 885
           },
           "team_gated": {
             "positions": 0,
@@ -5371,23 +5376,23 @@
           "ge30": {
             "positions": 46446,
             "owners": 38360,
-            "usd": 140482.0563079099,
+            "usd": 140326.5118765241,
             "unpriced": 35,
-            "ownersMin10": 885
+            "ownersMin10": 884
           },
           "ge90": {
             "positions": 46446,
             "owners": 38360,
-            "usd": 140482.0563079099,
+            "usd": 140326.5118765241,
             "unpriced": 35,
-            "ownersMin10": 885
+            "ownersMin10": 884
           },
           "ge180": {
             "positions": 46446,
             "owners": 38360,
-            "usd": 140482.0563079099,
+            "usd": 140326.5118765241,
             "unpriced": 35,
-            "ownersMin10": 885
+            "ownersMin10": 884
           }
         },
         "agedEstimated": {
@@ -5424,9 +5429,9 @@
           "protocol_closure": {
             "positions": 46501,
             "owners": 38389,
-            "usd": 140515.97603162393,
+            "usd": 140360.23004017328,
             "unpriced": 35,
-            "ownersMin10": 886
+            "ownersMin10": 885
           },
           "position_interaction": {
             "positions": 0,
@@ -5446,11 +5451,11 @@
         "headline": {
           "positions": 46446,
           "owners": 38360,
-          "usd": 140482.0563079099,
+          "usd": 140326.5118765241,
           "unpriced": 35,
-          "ownersMin10": 885
+          "ownersMin10": 884
         },
-        "headlineTopOwnerShare": 0.34993471137074694,
+        "headlineTopOwnerShare": 0.3502976284642221,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -5462,19 +5467,19 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 43225
+          "positions": 43231
         },
         {
           "upTo": 10,
-          "positions": 2358
+          "positions": 2354
         },
         {
           "upTo": 100,
-          "positions": 798
+          "positions": 797
         },
         {
           "upTo": 1000,
-          "positions": 77
+          "positions": 76
         },
         {
           "upTo": 10000,
@@ -5526,29 +5531,29 @@
           "pages": 6,
           "newCandidates": 0,
           "candidates": 298,
-          "start": "2026-11-23T13:11:52.502Z",
-          "end": "2026-11-23T13:12:12.928Z",
+          "start": "2026-11-30T14:24:25.433Z",
+          "end": "2026-11-30T14:24:35.089Z",
           "cursor": "{\"v\":\"7467827277\",\"repaid\":{\"0xc65cc3af90e1abac27eee016ab7f5d86ed74ce348dd94e2e520ac3644b1f306e\":\"2026-05-01T13:37:34.753Z\",\"0xeaf26f5c568e10e1c7c53c1cbf3cfb6ba945ab6246d434311d2ccceddea7ea2b\":\"2026-05-07T16:32:48.032Z\",\"0x35fc0184c6b50ad589f724150f79c1df82c2e4dd7ea1c7475c54b8e84297513c\":\"2026-10-03T12:29:51.253Z\",\"0xbb4a8724ff16bbf437f1d30a1996ed63cf5e8ded7a7c9d2adf88b6908d0c4f76\":\"2026-05-05T01:16:25.517Z\",\"0x4f22cdfe054062f6ee53f1b32945e87d7196c8e115864bbc23768f44cac9040c\":\"2026-05-01T13:35:24.679Z\",\"0xb71d7ce49ec64cc183c13b85940289d456790379e6744de55c6efd1f7a8db37d\":\"2026-05-01T13:35:24.679Z\",\"0xeb94d1ccf22611e8b2b6204214d3bfb5326e890e6a75e1759319c9206a6da766\":\"2026-05-01T13:37:34.753Z\",\"0x0000000000000000000000000000000000000000000000000000000000000000\":\"2026-10-03T12:29:51.253Z\",\"0x75c1fcb3d2032b805326de43110b00356bcde03d81a69b93a3878fc82fefdafa\":\"2026-05-05T01:16:25.517Z\",\"0x000000000000000000000000000000000000000000000000000000000000000a\":\"2026-10-03T12:29:51.253Z\",\"0x8b2de3259a50e92eaee9e17dc2010cd9369d8e9967334093dac73f31451137e0\":\"2026-05-01T13:37:34.753Z\",\"0x0000000000000000000000000000000000000000000000000000000000000001\":\"2026-10-03T12:29:51.253Z\",\"0xa259be733b6a759909f92815927fa213904df6540519568692caf0b068fe8e62\":\"2026-05-05T01:16:25.517Z\",\"0x0bc8b183a8bfbd127e2a7a53944c10fd7d22f34e20d336c9a85f375f552ef951\":\"2026-05-06T05:58:23.308Z\",\"0x24ea5464797832fbec69b58e20226e63531d44ea0b485bcf68c82630a3e2fb4b\":\"2026-05-05T01:16:25.517Z\",\"0xafe4f68733d3d9ad07a717d2fed2fdd5743a71c529ddfa8dfa70bff540f4c690\":\"2026-10-03T12:29:51.253Z\",\"0x3c4a6770d41e71c587e41a56739ddd4292c663ad767d6620b8702f329cbad2a4\":\"2026-05-01T13:37:34.753Z\",\"0x251759ca9d4893c447a52b1cc8514a75a9ce4275a37243ac686f8a1316acc257\":\"2026-05-05T01:16:25.517Z\",\"0x111ae3e5bc816a5e63c2da97d0aa3886519e0cd5e4b046659fa35796bd11542a\":\"2026-10-03T12:29:30.242Z\",\"0x84b90e00f0a348084a3d7f79692a5a512478be53414e8790eb85065ab19450fa\":\"2026-05-05T01:16:25.517Z\",\"0x2ca0df6dc48ab381e0768b6cfdb128940669f4874ce9244e356a2c9603342872\":\"2026-05-01T13:37:34.753Z\",\"0x004e57091b8a64f37457ac18bb7056b751c6663d8510c5bc454c3c496f93dd0f\":\"2026-10-03T12:29:30.242Z\",\"0x57c90ea04ea67cbf2f56f766a2d7a70e232299aa0096fe3eb599abfa4ec3e9e9\":\"2026-05-14T13:41:02.307Z\",\"0xd671296d7bc292a719d857f4781d773f8e604b6c6cf2581bed17051ae2ee7223\":\"2026-10-03T12:29:30.242Z\",\"0x8a011581025f16d7c1fd6ad6716613d0ee163d25fea01e28f8543251a3c42385\":\"2026-10-03T12:29:30.242Z\",\"0x5b4c0a3af6b00f35e734e6b85c12355a0af0c3574e586fb34cab98431153674c\":\"2026-05-14T13:41:02.307Z\",\"0xc3471fcb3aeef68f16fe828042b42c7423d184ec921d3f6d4caa700b86922f28\":\"2026-10-03T12:29:30.242Z\",\"0x62f0089b9c0957e4a261cefe0e5c9b03acf40c876e375b7dc29284233aca454b\":\"2026-05-14T13:41:02.307Z\",\"0xdce863abc0b25c80abf2ebbfbbf7d614cf90c083e5fb96231861d6b4d0c9abf5\":\"2026-05-14T13:41:02.307Z\",\"0x3730a20592af008d098299c7114796eff1a2ebd2f47efda884f155b93412bd80\":\"2026-10-03T12:29:30.242Z\",\"0xb614bfdf9edc39b330bbf9c3c5bcd0473eee2f6d4e21748629cc367869ece627\":\"2026-10-03T12:29:30.242Z\",\"0x8eae29c626c56a404a6c4ce9d9cc11c599b4fe6ab62a4f5b18ef4e47ebcf79c6\":\"2026-10-03T12:29:30.242Z\",\"0x85059c9619d3a67e11dfce94d85d3ca6b2056989903d4dfa1327807929e99bd7\":\"2026-05-07T16:32:48.032Z\",\"0x4b185ddc6b6d6b73a9bc4564fa4657e1421dece23de7eed68b98d7247ec9d299\":\"2026-05-03T12:04:34.676Z\",\"0x4d97e0e72fdb71db387351fad9ef3a2bb7ca225705c4253a608d8c713fafcb46\":\"2026-05-05T01:16:25.517Z\",\"0x2419fddc1fc2c98aa330b743e7119563748ab03d6cd47c2b4e9bb843d307686b\":\"2026-05-05T01:16:25.517Z\",\"0x53cf0809d070effe3cf74d7ba5efc22bb4fe111359b657f8fcc9b452d2d789ed\":\"2026-05-05T01:16:25.517Z\",\"0xdb7d3994477147d76c18346ebe7510ab6fa9db3886df5666f6dca4896badc087\":\"2026-05-05T01:16:25.517Z\",\"0x1cf5247e07d16337781f49a927e3f228ad6f606ddc3c4e5f7c53d6829f34b728\":\"2026-05-05T11:30:53.669Z\",\"0x8565ae44ad552adc49a230949314215083e3887e886aeba9ebc5b91555230192\":\"2026-05-05T11:30:53.669Z\",\"0xb1eec540b8e96d088753654dfaeb1814c9f23c45de2ce94e88168f8c5a83accc\":\"2026-05-05T11:30:53.669Z\",\"0xaf529e5e7a026a0f46ce55cabc0a8fa9c3a7f2984cd70a6774c16223fd30d8de\":\"2026-05-27T07:40:33.491Z\",\"0x277feaaf37cd5ec2042b41ad87651535a28e37d9e4c6b28cdf60e9d7e8252774\":\"2026-05-27T07:40:33.491Z\",\"0x2d48a823177d36414bbe19eeb03df64b5a45b28ed2be4f68ea8eb39fef839044\":\"2026-05-05T11:51:49.849Z\",\"0xad3ac04346378e5fbaab46340150150d21c0a2848765011fbe426558e2068bf0\":\"2026-05-05T11:51:49.849Z\",\"0xd2cfaf86b6069b245ea9f8e5748b607b85dfc5b37c7177c72ebcfa335baaeaa5\":\"2026-05-05T11:51:49.849Z\",\"0x7fa506a41bd81baf4091723f2d33affca71aded4abd9991f172500d977cfb5e8\":\"2026-05-05T11:59:27.301Z\",\"0xad63189e00c1af76fbb4939789ff370a674dceed1ad2d43007ba19bb7b0433e4\":\"2026-05-05T11:59:27.301Z\",\"0x377e62d2d110afc474d098180b7c2736354ef5f2d56a0d2fe9ee9fba35451bfc\":\"2026-05-05T11:59:27.301Z\",\"0xf896199f9c9466d56236170cedcd14bf703bfa6e8af2b08999c785c73aa2fff9\":\"2026-05-05T12:09:16.869Z\",\"0x1683f25cc4e7b3609bb1ef0098d5b7ecb4f47d04886d38d5860b21a61e1e857e\":\"2026-05-05T12:09:16.869Z\",\"0xbf0449b59fdfeb888de8605148d505804360cf540561e7f0d4f2e50b407a3b37\":\"2026-05-05T12:09:16.869Z\",\"0xe96172cac63acab0a4760fed10c620cdc54d0c3218bd362e7451c891e4431b3b\":\"2026-05-05T12:51:48.976Z\",\"0x0a7660f549c130291df5ffaf2abb73b1dfd346e0ec7428b9dec4f2a83c968c44\":\"2026-05-05T12:51:48.976Z\",\"0xdb9763cc5c7d516d49d13fbb707d15dd45dc0945ba0fef2a257f4de764ee952f\":\"2026-05-05T12:51:48.976Z\",\"0x4c932249fcd0f87d4e5fcfe3b86f37b760d1e5a894184f08301e47c519a4f4dc\":\"2026-05-05T12:51:48.976Z\",\"0x66c6bc3d50ad5a2e410b12d10ff14226110bb4566bd13c7df85c7a6154f510d0\":\"2026-05-05T12:51:48.976Z\",\"0x2992d8c390f611ef939dde06cecd33e313da8da1fd4d88a524e381faf73e97d0\":\"2026-05-05T12:54:55.004Z\",\"0x03103cd067b3cd6d89aa92b152f9385deaea0d583ef2bef5696d2dc24c6e5d2d\":\"2026-05-05T12:54:55.004Z\",\"0x65a0279eb826c8972c55b3c7f582695f2f0d2153650727d404e59d819be481b7\":\"2026-05-05T13:01:52.555Z\",\"0x2e96a95b8ef10bc3c028085b3c07000cc556af69b40b8c57ccda2075ba97c657\":\"2026-05-05T13:01:52.555Z\",\"0xd410c9405709aea74fde10fdeff44a0f4dbf988fe0774d4751ef6ec1b94ed637\":\"2026-05-05T13:01:52.555Z\",\"0xbc9190bf8e3e31ed9a2477f6520d85def72fa456ffc0fb173f77c04647a5328e\":\"2026-05-06T05:58:23.308Z\",\"0x65319db16e11e94c21c2244417f57dff38dc19c0b46d93b81dcc80bab564faab\":\"2026-05-06T05:58:23.308Z\",\"0x01f18ebddf6a06b0d8bc3b3420edb3d5d823f38e50209e10992f41b8532307cf\":\"2026-05-06T05:58:23.308Z\",\"0x9878676408db6da03fa87a5a3ce6ad5c4600be83a605043ae65f25e54f36e5d2\":\"2026-05-06T05:58:23.308Z\",\"0xd948c1949fd4761acb58da504ab0024f19f75fa6aa1d0028f7661cab77eedbc4\":\"2026-05-06T05:58:23.308Z\",\"0xb9a03785a3a6c62cfab5f89776e1169b063d7eb3a1d8e130cdbae1d109778d6b\":\"2026-05-07T01:22:11.917Z\",\"0x946f8497a8a0fcaeb99181aa97a062e546e7f91188d093209c10ba13223268ca\":\"2026-05-07T01:22:11.917Z\",\"0x8380feba03cebd7e02b32a1ff6d70cc376896c71aca0fb4e7acebbc4cc1c465e\":\"2026-05-07T01:22:11.917Z\",\"0x334ce48d1371858e33f205f67c12a65cca3260435d0a5a09b44411faf75c1ac0\":\"2026-05-07T16:32:48.032Z\",\"0x25b8e0e2d9ed2023cb039decda298cb990a45963d27e2fa42f3c58f196f9b9b6\":\"2026-05-07T16:33:21.689Z\",\"0xd92ecab9a33e8fcf4d20cd8300cd26d32b86e28c44f7faf6ceee9b39672fb7c3\":\"2026-05-07T16:33:21.689Z\",\"0xdeea923dc5c2a9e362809a67b1ecce44ffa395cf8fd21011eaa45b947824d275\":\"2026-05-07T16:33:21.689Z\",\"0xac94887604a16e9a12650965d21f23e67d68e0eec6dce5aa4948c3235f04e3b4\":\"2026-05-07T16:33:21.689Z\",\"0x46e2dbe99d3bc19a971fb8afe700e3b7c32583c605fa792b7771284e306d2d22\":\"2026-05-11T19:52:57.263Z\",\"0x0260b9a2e17a83d2c30e7afe2d3f2c36577e56ab40d1741ad1f9f00528769df3\":\"2026-05-11T19:52:57.263Z\",\"0x68f9d40683338ae7a6fb95419adbb1c53c23ce3d857655bce91e2698ec7cd78e\":\"2026-05-11T19:52:57.263Z\",\"0xc087b23bdf43836d7fc798643831d32a4ff38bdacfb71c70823e44af6cabf086\":\"2026-05-12T10:58:47.646Z\",\"0x1b59399b160b0b098fc372962c4c0ccdbd87d3810ca483fdb47ca28c51ffbff8\":\"2026-05-12T10:58:47.646Z\",\"0x7709673ccd6867aebc01b7f01c12427c78e44d79133e0a20c6a67ea2c3e637bb\":\"2026-05-12T10:58:47.646Z\",\"0x7d5104b43e3d2862d8e824785f5af1cfa9704d491852838e3a60498e771ea143\":\"2026-05-27T07:40:33.491Z\",\"0x8058932a1a7dd5eab781091fb77cb3d09834c1848d800503d5a00b347f9a3305\":\"2026-05-27T07:40:33.491Z\",\"0x92f71b09a26aeed89d12e2e39e4bbd8b631a8eacc99e01f55a5e0fffce73d22e\":\"2026-05-27T07:40:33.491Z\",\"0x3c6a43e1359b789e2f0f62bd26c6a0f9aa3ff9a5f37cdc98a16da5defd98285a\":\"2026-10-03T12:29:51.253Z\",\"0x3ca0e72ecca4fdb07e752018de1de5221d4ae1fc3046d4e5bcb0a961fcf9bf3c\":\"2026-10-03T12:29:30.242Z\",\"0x22c574ccac89c322fe232d9aba27b851f96206ef9bd2885cdc35fc88153934cb\":\"2026-10-03T12:29:51.253Z\",\"0xf07e627eaeb400b730735e63b27574c2654085ea043b87270556d2d285ddb800\":\"2026-10-03T12:29:30.242Z\",\"0xc61559654796048e20328651d0b64a3eefafc8991ee6c1eecd5b20cdea2117ee\":\"2026-10-03T12:29:51.253Z\",\"0x00d749af744ec26c7b2d182da31f918e1aecc44d4ac1a9a4946f40674739f0ab\":\"2026-10-03T12:29:51.253Z\",\"0x2e99e69105fff928954670285bf1b4e898987afac10cf8296963a3b1c1d8c5ba\":\"2026-10-03T12:29:51.253Z\",\"0xa918e3709f58d2c9482a04e214e034aeafbc006cb263f603c74f65952d89c526\":\"2026-10-03T12:29:51.253Z\",\"0x3aa470785cf81b2a0fff7fb20de3242de5cbb5f3dfcc429c1a70e8408ee9873a\":\"2026-10-03T12:29:51.253Z\"}}"
         },
         "verification": {
           "read": 298,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:12:13.603Z",
-          "ledgerFrom": "8184963540",
-          "end": "2026-11-23T13:12:17.503Z",
-          "ledgerTo": "8184964242"
+          "start": "2026-11-30T14:24:35.888Z",
+          "ledgerFrom": "8289047623",
+          "end": "2026-11-30T14:24:40.549Z",
+          "ledgerTo": "8289048479"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184959817",
-          "timestamp": "2026-11-23T13:11:50.858879Z"
+          "version": "8289045577",
+          "timestamp": "2026-11-30T14:24:23.270581Z"
         },
         "watermarkAfter": {
-          "version": "8184963078",
-          "timestamp": "2026-11-23T13:12:10.687482Z"
+          "version": "8289047228",
+          "timestamp": "2026-11-30T14:24:33.467124Z"
         },
         "sanity": {
           "check": "none",
@@ -5557,12 +5562,12 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:12:17.503Z",
+      "lastSuccessAt": "2026-11-30T14:24:40.549Z",
       "totals": {
         "face": {
           "positions": 229,
           "owners": 209,
-          "usd": 4698.129461899907,
+          "usd": 4610.762210166195,
           "unpriced": 0,
           "ownersMin10": 12
         },
@@ -5570,7 +5575,7 @@
           "recoverable": {
             "positions": 228,
             "owners": 208,
-            "usd": 2494.6434148147728,
+            "usd": 2442.6057716542646,
             "unpriced": 0,
             "ownersMin10": 11
           },
@@ -5607,7 +5612,7 @@
           "recoverable": {
             "positions": 228,
             "owners": 208,
-            "usd": 2581.7845680460514,
+            "usd": 2528.3340460814816,
             "unpriced": 0,
             "ownersMin10": 11
           },
@@ -5621,7 +5626,7 @@
           "blocked": {
             "positions": 1,
             "owners": 1,
-            "usd": 2116.3448938538545,
+            "usd": 2082.4281640847153,
             "unpriced": 0,
             "ownersMin10": 1
           },
@@ -5644,21 +5649,21 @@
           "ge30": {
             "positions": 228,
             "owners": 208,
-            "usd": 2494.6434148147728,
+            "usd": 2442.6057716542646,
             "unpriced": 0,
             "ownersMin10": 11
           },
           "ge90": {
             "positions": 228,
             "owners": 208,
-            "usd": 2494.6434148147728,
+            "usd": 2442.6057716542646,
             "unpriced": 0,
             "ownersMin10": 11
           },
           "ge180": {
             "positions": 228,
             "owners": 208,
-            "usd": 2494.6434148147728,
+            "usd": 2442.6057716542646,
             "unpriced": 0,
             "ownersMin10": 11
           }
@@ -5697,7 +5702,7 @@
           "protocol_closure": {
             "positions": 228,
             "owners": 208,
-            "usd": 2494.6434148147728,
+            "usd": 2442.6057716542646,
             "unpriced": 0,
             "ownersMin10": 11
           },
@@ -5719,11 +5724,11 @@
         "headline": {
           "positions": 228,
           "owners": 208,
-          "usd": 2494.6434148147728,
+          "usd": 2442.6057716542646,
           "unpriced": 0,
           "ownersMin10": 11
         },
-        "headlineTopOwnerShare": 0.7565035221758158,
+        "headlineTopOwnerShare": 0.7604901348614939,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -5787,30 +5792,30 @@
         "scope": "stores holding any LP coin in 0x16fe2df00ea7dde4a63409201f7f4e536bde7bb7335526a35d05111e68aa322c::AnimeSwapPoolV1::PairInfo (current_fungible_asset_balances, amount > 0), except the pool account",
         "enumeration": {
           "pages": 406,
-          "newCandidates": 1,
+          "newCandidates": 0,
           "candidates": 6533,
-          "start": "2026-11-23T13:12:17.738Z",
-          "end": "2026-11-23T13:13:37.943Z"
+          "start": "2026-11-30T14:24:40.823Z",
+          "end": "2026-11-30T14:26:04.407Z"
         },
         "verification": {
-          "read": 6530,
+          "read": 6525,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:13:38.332Z",
-          "ledgerFrom": "8184977250",
-          "end": "2026-11-23T13:17:03.913Z",
-          "ledgerTo": "8185010817"
+          "start": "2026-11-30T14:26:04.748Z",
+          "ledgerFrom": "8289065837",
+          "end": "2026-11-30T14:29:53.861Z",
+          "ledgerTo": "8289114266"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8184963993",
-          "timestamp": "2026-11-23T13:12:15.955096Z"
+          "version": "8289048125",
+          "timestamp": "2026-11-30T14:24:38.415943Z"
         },
         "watermarkAfter": {
-          "version": "8184976980",
-          "timestamp": "2026-11-23T13:13:36.225143Z"
+          "version": "8289065597",
+          "timestamp": "2026-11-30T14:26:03.250529Z"
         },
         "sanity": {
           "check": "payouts found <= pool reserves, per pool and side",
@@ -5819,22 +5824,22 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:17:03.913Z",
+      "lastSuccessAt": "2026-11-30T14:29:53.861Z",
       "totals": {
         "face": {
           "positions": 16289,
           "owners": 6524,
-          "usd": 4263.748986668978,
+          "usd": 4229.276772198664,
           "unpriced": 3628,
-          "ownersMin10": 62
+          "ownersMin10": 59
         },
         "byStatus": {
           "recoverable": {
             "positions": 16228,
             "owners": 6472,
-            "usd": 4263.7429432994195,
+            "usd": 4229.27086149963,
             "unpriced": 3587,
-            "ownersMin10": 62
+            "ownersMin10": 59
           },
           "team_gated": {
             "positions": 0,
@@ -5869,9 +5874,9 @@
           "recoverable": {
             "positions": 16228,
             "owners": 6472,
-            "usd": 4263.7429432994195,
+            "usd": 4229.27086149963,
             "unpriced": 3587,
-            "ownersMin10": 62
+            "ownersMin10": 59
           },
           "team_gated": {
             "positions": 0,
@@ -5883,7 +5888,7 @@
           "blocked": {
             "positions": 61,
             "owners": 60,
-            "usd": 0.006043369558569999,
+            "usd": 0.005910699033719999,
             "unpriced": 41,
             "ownersMin10": 0
           },
@@ -5906,9 +5911,9 @@
           "ge30": {
             "positions": 16218,
             "owners": 6471,
-            "usd": 4263.664336716236,
+            "usd": 4229.193491734332,
             "unpriced": 3586,
-            "ownersMin10": 62
+            "ownersMin10": 59
           },
           "ge90": {
             "positions": 0,
@@ -5959,9 +5964,9 @@
           "protocol_closure": {
             "positions": 16228,
             "owners": 6472,
-            "usd": 4263.7429432994195,
+            "usd": 4229.27086149963,
             "unpriced": 3587,
-            "ownersMin10": 62
+            "ownersMin10": 59
           },
           "position_interaction": {
             "positions": 0,
@@ -5997,15 +6002,15 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 11828
+          "positions": 11832
         },
         {
           "upTo": 10,
-          "positions": 762
+          "positions": 759
         },
         {
           "upTo": 100,
-          "positions": 51
+          "positions": 50
         },
         {
           "upTo": 1000,
@@ -6025,7 +6030,7 @@
           {
             "asset": "0x16fe2df00ea7dde4a63409201f7f4e536bde7bb7335526a35d05111e68aa322c::AnimeCoin::ANI",
             "status": "recoverable",
-            "raw": "42217913671633",
+            "raw": "42111913687707",
             "positions": 1137,
             "owners": 1019,
             "symbol": "ANI",
@@ -6034,7 +6039,7 @@
           {
             "asset": "0x84d7aeef42d38a5ffc3ccef853e1b82e4958659d16a7de736a29c55fbbeb0114::staked_aptos_coin::StakedAptosCoin",
             "status": "recoverable",
-            "raw": "19328802830",
+            "raw": "19040203393",
             "positions": 722,
             "owners": 686,
             "symbol": "tAPT",
@@ -6043,7 +6048,7 @@
           {
             "asset": "0x881ac202b1f1e6ad4efcff7a1d0579411533f2502417a19211cfc49751ddb5f4::coin::MOJO",
             "status": "recoverable",
-            "raw": "15468191121949",
+            "raw": "15337560106089",
             "positions": 555,
             "owners": 530,
             "symbol": "MOJO",
@@ -6061,7 +6066,7 @@
           {
             "asset": "0xa2eda21a58856fda86451436513b867c97eecb4ba099da5775520e0f7492e852::coin::T",
             "status": "recoverable",
-            "raw": "32181070",
+            "raw": "32008236",
             "positions": 156,
             "owners": 153,
             "symbol": "whUSDT",
@@ -6070,7 +6075,7 @@
           {
             "asset": "0x1000000fa32d122c18a6a31c009ce5e71674f22d06a581bb0a15575e6addadcc::usda::USDA",
             "status": "recoverable",
-            "raw": "315693754",
+            "raw": "315890321",
             "positions": 146,
             "owners": 141,
             "symbol": "USDA",
@@ -6088,7 +6093,7 @@
           {
             "asset": "0x777821c78442e17d82c3d7a371f42de7189e4248e529fe6eee6bca40ddbb::apcoin::ApCoin",
             "status": "recoverable",
-            "raw": "9952726864233",
+            "raw": "9915079508042",
             "positions": 133,
             "owners": 124,
             "symbol": "APC",
@@ -6097,7 +6102,7 @@
           {
             "asset": "0xae478ff7d83ed072dbc5e264250e67ef58f57c99d89b447efd8a0a2e8b2be76e::coin::T",
             "status": "recoverable",
-            "raw": "157841",
+            "raw": "157240",
             "positions": 64,
             "owners": 64,
             "symbol": "whWBTC",
@@ -6106,7 +6111,7 @@
           {
             "asset": "0xdd89c0e695df0692205912fb69fc290418bed0dbe6e4573d744a6d5e6bab6c13::coin::T",
             "status": "recoverable",
-            "raw": "25835956",
+            "raw": "25819880",
             "positions": 54,
             "owners": 47,
             "symbol": "whSOL",
@@ -6115,7 +6120,7 @@
           {
             "asset": "0xcc8a89c8dce9693d354449f1f73e60e14e347417854f029db5bc8e7454008abb::coin::T",
             "status": "recoverable",
-            "raw": "5062636",
+            "raw": "5147188",
             "positions": 39,
             "owners": 37,
             "symbol": "whWETH",
@@ -6124,7 +6129,7 @@
           {
             "asset": "0x16fe2df00ea7dde4a63409201f7f4e536bde7bb7335526a35d05111e68aa322c::AnimeCoin::ANI",
             "status": "blocked",
-            "raw": "250754",
+            "raw": "250850",
             "positions": 38,
             "owners": 38,
             "symbol": "ANI",
@@ -6133,7 +6138,7 @@
           {
             "asset": "0x8d87a65ba30e09357fa2edea2c80dbac296e5dec2b18287113500b902942929d::celer_coin_manager::UsdcCoin",
             "status": "recoverable",
-            "raw": "6257513",
+            "raw": "6241217",
             "positions": 35,
             "owners": 34,
             "symbol": "ceUSDC",
@@ -6142,7 +6147,7 @@
           {
             "asset": "0x8d87a65ba30e09357fa2edea2c80dbac296e5dec2b18287113500b902942929d::celer_coin_manager::BusdCoin",
             "status": "recoverable",
-            "raw": "1012277265",
+            "raw": "1006856313",
             "positions": 20,
             "owners": 19,
             "symbol": "BUSD",
@@ -6151,7 +6156,7 @@
           {
             "asset": "0x27fafcc4e39daac97556af8a803dbb52bcb03f0821898dc845ac54225b9793eb::move_coin::MoveCoin",
             "status": "recoverable",
-            "raw": "132403983729",
+            "raw": "127842059586",
             "positions": 19,
             "owners": 18,
             "symbol": "MOVE",
@@ -6187,7 +6192,7 @@
           {
             "asset": "0x8d87a65ba30e09357fa2edea2c80dbac296e5dec2b18287113500b902942929d::celer_coin_manager::BnbCoin",
             "status": "recoverable",
-            "raw": "122591",
+            "raw": "122629",
             "positions": 11,
             "owners": 10,
             "symbol": "BNB",
@@ -6205,7 +6210,7 @@
           {
             "asset": "0x8d87a65ba30e09357fa2edea2c80dbac296e5dec2b18287113500b902942929d::celer_coin_manager::UsdtCoin",
             "status": "recoverable",
-            "raw": "210409",
+            "raw": "214256",
             "positions": 8,
             "owners": 7,
             "symbol": "ceUSDT",
@@ -6241,7 +6246,7 @@
           {
             "asset": "0x8d87a65ba30e09357fa2edea2c80dbac296e5dec2b18287113500b902942929d::celer_coin_manager::DaiCoin",
             "status": "recoverable",
-            "raw": "1379365",
+            "raw": "1193648",
             "positions": 6,
             "owners": 6,
             "symbol": "DAI",
@@ -6278,28 +6283,28 @@
           "pages": 126,
           "newCandidates": 0,
           "candidates": 624,
-          "start": "2026-11-23T13:17:13.132Z",
-          "end": "2026-11-23T13:17:38.234Z"
+          "start": "2026-11-30T14:30:06.475Z",
+          "end": "2026-11-30T14:30:34.824Z"
         },
         "verification": {
-          "read": 148,
+          "read": 314,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:17:38.665Z",
-          "ledgerFrom": "8185016465",
-          "end": "2026-11-23T13:17:46.435Z",
-          "ledgerTo": "8185017715"
+          "start": "2026-11-30T14:30:35.325Z",
+          "ledgerFrom": "8289130696",
+          "end": "2026-11-30T14:30:55.415Z",
+          "ledgerTo": "8289139229"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8185012078",
-          "timestamp": "2026-11-23T13:17:11.493567Z"
+          "version": "8289118106",
+          "timestamp": "2026-11-30T14:30:03.251442Z"
         },
         "watermarkAfter": {
-          "version": "8185016092",
-          "timestamp": "2026-11-23T13:17:36.504575Z"
+          "version": "8289129953",
+          "timestamp": "2026-11-30T14:30:33.289188Z"
         },
         "sanity": {
           "check": "none",
@@ -6308,12 +6313,12 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:17:46.435Z",
+      "lastSuccessAt": "2026-11-30T14:30:55.415Z",
       "totals": {
         "face": {
           "positions": 849,
           "owners": 343,
-          "usd": 20463.619081512792,
+          "usd": 20121.313435365886,
           "unpriced": 80,
           "ownersMin10": 18
         },
@@ -6321,7 +6326,7 @@
           "recoverable": {
             "positions": 849,
             "owners": 343,
-            "usd": 20463.619081512792,
+            "usd": 20121.313435365886,
             "unpriced": 80,
             "ownersMin10": 18
           },
@@ -6358,7 +6363,7 @@
           "recoverable": {
             "positions": 849,
             "owners": 343,
-            "usd": 20463.619081512792,
+            "usd": 20121.313435365886,
             "unpriced": 80,
             "ownersMin10": 18
           },
@@ -6395,7 +6400,7 @@
           "ge30": {
             "positions": 849,
             "owners": 343,
-            "usd": 20463.619081512792,
+            "usd": 20121.313435365886,
             "unpriced": 80,
             "ownersMin10": 18
           },
@@ -6448,7 +6453,7 @@
           "protocol_closure": {
             "positions": 849,
             "owners": 343,
-            "usd": 20463.619081512792,
+            "usd": 20121.313435365886,
             "unpriced": 80,
             "ownersMin10": 18
           },
@@ -6490,11 +6495,11 @@
         },
         {
           "upTo": 10,
-          "positions": 63
+          "positions": 62
         },
         {
           "upTo": 100,
-          "positions": 16
+          "positions": 17
         },
         {
           "upTo": 1000,
@@ -6514,7 +6519,7 @@
           {
             "asset": "0x173fcd3fda2c89d4702e3d307d4dcc8358b03d9f36189179d2bddd9585e96e27::coin_factory::Emojicoin",
             "status": "recoverable",
-            "raw": "207404532402489",
+            "raw": "207806868560338",
             "positions": 13,
             "owners": 12,
             "symbol": "🦁♥️",
@@ -6541,7 +6546,7 @@
           {
             "asset": "0x534e4c3dc0f038dab1a8259e89301c4da58779a5d482fb354a41c08147e6b9ec",
             "status": "recoverable",
-            "raw": "11361838394",
+            "raw": "11874555243",
             "positions": 11,
             "owners": 11,
             "symbol": "USDA",
@@ -6550,7 +6555,7 @@
           {
             "asset": "0xe4ccb6d39136469f376242c31b34d10515c8eaaa38092f804db8e08a8f53c5b2::assets_v1::EchoCoin002",
             "status": "recoverable",
-            "raw": "13672505941112",
+            "raw": "13095565139593",
             "positions": 6,
             "owners": 5,
             "symbol": "GUI",
@@ -6568,7 +6573,7 @@
           {
             "asset": "0xeeb5ba9616292d315edc8ce36a25b921bab879b2a7088d479d12b0c182bd28c8",
             "status": "recoverable",
-            "raw": "4501998858426",
+            "raw": "4503890231995",
             "positions": 5,
             "owners": 4,
             "symbol": "CATTOS  ",
@@ -6658,7 +6663,7 @@
           {
             "asset": "0x4e1854f6d332c9525e258fb6e66f84b6af8aba687bbcb832a24768c4e175feec::abtc::ABTC",
             "status": "recoverable",
-            "raw": "12722790",
+            "raw": "12677130",
             "positions": 1,
             "owners": 1,
             "symbol": "aBTC",
@@ -6713,29 +6718,29 @@
           "pages": 23,
           "newCandidates": 0,
           "candidates": 1720,
-          "start": "2026-11-23T13:17:47.366Z",
-          "end": "2026-11-23T13:17:52.176Z",
-          "cursor": "{\"v\":\"8185017646\",\"moved\":{}}"
+          "start": "2026-11-30T14:30:55.960Z",
+          "end": "2026-11-30T14:31:01.843Z",
+          "cursor": "{\"v\":\"8289139109\",\"moved\":{}}"
         },
         "verification": {
-          "read": 1456,
+          "read": 1559,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:17:52.621Z",
-          "ledgerFrom": "8185018678",
-          "end": "2026-11-23T13:18:12.118Z",
-          "ledgerTo": "8185022027"
+          "start": "2026-11-30T14:31:02.135Z",
+          "ledgerFrom": "8289141594",
+          "end": "2026-11-30T14:31:28.843Z",
+          "ledgerTo": "8289153568"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8185017646",
-          "timestamp": "2026-11-23T13:17:45.657649Z"
+          "version": "8289139109",
+          "timestamp": "2026-11-30T14:30:54.777206Z"
         },
         "watermarkAfter": {
-          "version": "8185018475",
-          "timestamp": "2026-11-23T13:17:50.962758Z"
+          "version": "8289141594",
+          "timestamp": "2026-11-30T14:31:00.707619Z"
         },
         "sanity": {
           "check": "amounts payable <= pool reserves, per pair and side",
@@ -6744,12 +6749,12 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:18:12.118Z",
+      "lastSuccessAt": "2026-11-30T14:31:28.843Z",
       "totals": {
         "face": {
           "positions": 1865,
           "owners": 1378,
-          "usd": 3250.8182701964934,
+          "usd": 3235.8023448584613,
           "unpriced": 591,
           "ownersMin10": 5
         },
@@ -6757,7 +6762,7 @@
           "recoverable": {
             "positions": 1861,
             "owners": 1378,
-            "usd": 3248.4354319425534,
+            "usd": 3233.4196234085653,
             "unpriced": 589,
             "ownersMin10": 5
           },
@@ -6794,7 +6799,7 @@
           "recoverable": {
             "positions": 1861,
             "owners": 1378,
-            "usd": 3248.4354319425534,
+            "usd": 3233.4196234085653,
             "unpriced": 589,
             "ownersMin10": 5
           },
@@ -6808,7 +6813,7 @@
           "blocked": {
             "positions": 4,
             "owners": 2,
-            "usd": 2.38283825394,
+            "usd": 2.382721449896,
             "unpriced": 2,
             "ownersMin10": 0
           },
@@ -6831,7 +6836,7 @@
           "ge30": {
             "positions": 1861,
             "owners": 1378,
-            "usd": 3248.4354319425534,
+            "usd": 3233.4196234085653,
             "unpriced": 589,
             "ownersMin10": 5
           },
@@ -6884,7 +6889,7 @@
           "protocol_closure": {
             "positions": 1861,
             "owners": 1378,
-            "usd": 3248.4354319425534,
+            "usd": 3233.4196234085653,
             "unpriced": 589,
             "ownersMin10": 5
           },
@@ -6922,11 +6927,11 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 1234
+          "positions": 1235
         },
         {
           "upTo": 10,
-          "positions": 27
+          "positions": 26
         },
         {
           "upTo": 100,
@@ -6968,7 +6973,7 @@
           {
             "asset": "0x84d7aeef42d38a5ffc3ccef853e1b82e4958659d16a7de736a29c55fbbeb0114::staked_aptos_coin::StakedAptosCoin",
             "status": "recoverable",
-            "raw": "456490872",
+            "raw": "358130090",
             "positions": 70,
             "owners": 68,
             "symbol": "tAPT",
@@ -6977,7 +6982,7 @@
           {
             "asset": "0xa2eda21a58856fda86451436513b867c97eecb4ba099da5775520e0f7492e852::coin::T",
             "status": "recoverable",
-            "raw": "1935532684",
+            "raw": "1947821731",
             "positions": 36,
             "owners": 34,
             "symbol": "whUSDT",
@@ -6986,7 +6991,7 @@
           {
             "asset": "0x8d87a65ba30e09357fa2edea2c80dbac296e5dec2b18287113500b902942929d::celer_coin_manager::UsdcCoin",
             "status": "recoverable",
-            "raw": "646573198",
+            "raw": "650944535",
             "positions": 23,
             "owners": 21,
             "symbol": "ceUSDC",
@@ -6995,7 +7000,7 @@
           {
             "asset": "0x8d87a65ba30e09357fa2edea2c80dbac296e5dec2b18287113500b902942929d::celer_coin_manager::UsdtCoin",
             "status": "recoverable",
-            "raw": "1850984392",
+            "raw": "1847291038",
             "positions": 16,
             "owners": 14,
             "symbol": "ceUSDT",
@@ -7043,17 +7048,17 @@
           "pages": 29,
           "newCandidates": 0,
           "candidates": 2341,
-          "start": "2026-11-23T13:18:13.843Z",
-          "end": "2026-11-23T13:18:20.253Z"
+          "start": "2026-11-30T14:31:31.120Z",
+          "end": "2026-11-30T14:31:37.823Z"
         },
         "verification": {
-          "read": 2334,
+          "read": 2337,
           "incomplete": 2295,
           "notReread": 4114,
-          "start": "2026-11-23T13:18:20.497Z",
-          "ledgerFrom": "8185023511",
-          "end": "2026-11-23T13:19:32.781Z",
-          "ledgerTo": "8185035351"
+          "start": "2026-11-30T14:31:38.095Z",
+          "ledgerFrom": "8289157638",
+          "end": "2026-11-30T14:32:58.823Z",
+          "ledgerTo": "8289187966"
         },
         "completeness": "degraded",
         "degradedReasons": [
@@ -7064,12 +7069,12 @@
           "Error: view 0xeab7ea4d635b6b6add79d5045c4a45d8148d88287b1cfa1c3b6a4b56f46839ed::user_logic::get_user_account_data: HTTP 400 {\"message\":\"Move abort in 0xf8e9225f460f75e2ffde5c6da5cd99aea2a3d14e93b18327a43a11c1c57c5ae0::oracle: E_PRICE_TIMEOUT(0x7): \",\"error_code\":\"invalid_input\",\"vm_error_code\":4016}"
         ],
         "watermarkBefore": {
-          "version": "8185022027",
-          "timestamp": "2026-11-23T13:18:11.967755Z"
+          "version": "8289153701",
+          "timestamp": "2026-11-30T14:31:29.096696Z"
         },
         "watermarkAfter": {
-          "version": "8185023290",
-          "timestamp": "2026-11-23T13:18:18.951237Z"
+          "version": "8289156857",
+          "timestamp": "2026-11-30T14:31:35.970188Z"
         },
         "sanity": {
           "check": "amounts found <= aToken supply, per reserve",
@@ -7083,17 +7088,17 @@
         "face": {
           "positions": 2959,
           "owners": 1175,
-          "usd": 167984.9733161334,
+          "usd": 164828.241643777,
           "unpriced": 789,
-          "ownersMin10": 158
+          "ownersMin10": 153
         },
         "byStatus": {
           "recoverable": {
             "positions": 1432,
             "owners": 1147,
-            "usd": 10304.239051126036,
+            "usd": 10028.216129801875,
             "unpriced": 391,
-            "ownersMin10": 24
+            "ownersMin10": 23
           },
           "team_gated": {
             "positions": 0,
@@ -7128,9 +7133,9 @@
           "recoverable": {
             "positions": 1432,
             "owners": 1147,
-            "usd": 10304.239051126036,
+            "usd": 10028.216129801875,
             "unpriced": 391,
-            "ownersMin10": 24
+            "ownersMin10": 23
           },
           "team_gated": {
             "positions": 0,
@@ -7142,9 +7147,9 @@
           "blocked": {
             "positions": 1521,
             "owners": 1172,
-            "usd": 157680.73426500696,
+            "usd": 154800.02551397544,
             "unpriced": 392,
-            "ownersMin10": 141
+            "ownersMin10": 137
           },
           "contract_held": {
             "positions": 6,
@@ -7165,9 +7170,9 @@
           "ge30": {
             "positions": 1432,
             "owners": 1147,
-            "usd": 10304.239051126036,
+            "usd": 10028.216129801875,
             "unpriced": 391,
-            "ownersMin10": 24
+            "ownersMin10": 23
           },
           "ge90": {
             "positions": 0,
@@ -7218,9 +7223,9 @@
           "protocol_closure": {
             "positions": 1432,
             "owners": 1147,
-            "usd": 10304.239051126036,
+            "usd": 10028.216129801875,
             "unpriced": 391,
-            "ownersMin10": 24
+            "ownersMin10": 23
           },
           "position_interaction": {
             "positions": 0,
@@ -7256,15 +7261,15 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 884
+          "positions": 886
         },
         {
           "upTo": 10,
-          "positions": 133
+          "positions": 132
         },
         {
           "upTo": 100,
-          "positions": 17
+          "positions": 16
         },
         {
           "upTo": 1000,
@@ -7376,29 +7381,29 @@
           "pages": 49,
           "newCandidates": 0,
           "candidates": 4190,
-          "start": "2026-11-23T13:19:33.569Z",
-          "end": "2026-11-23T13:19:43.285Z",
+          "start": "2026-11-30T14:32:59.732Z",
+          "end": "2026-11-30T14:33:10.488Z",
           "cursor": "{\"0x1ddda82f0491ef60282a1ae8c4c82908723f945f1f10b809dcf1b5b085f77b92::masterchef::deposit\":\"5090967447\",\"0x1ddda82f0491ef60282a1ae8c4c82908723f945f1f10b809dcf1b5b085f77b92::zap::zap_in_with_pair\":\"0\",\"0x1ddda82f0491ef60282a1ae8c4c82908723f945f1f10b809dcf1b5b085f77b92::zap::zap_in_with_pair_both_coin\":\"4671495629\",\"0x1ddda82f0491ef60282a1ae8c4c82908723f945f1f10b809dcf1b5b085f77b92::zap::zap_in_with_pair_coin\":\"5144221658\",\"0x1ddda82f0491ef60282a1ae8c4c82908723f945f1f10b809dcf1b5b085f77b92::zap::zap_in_with_single\":\"5162745817\",\"0x1ddda82f0491ef60282a1ae8c4c82908723f945f1f10b809dcf1b5b085f77b92::zap::zap_in_with_single_coin\":\"5158322694\"}"
         },
         "verification": {
-          "read": 3710,
+          "read": 3855,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T13:19:43.728Z",
-          "ledgerFrom": "8185037007",
-          "end": "2026-11-23T13:22:40.736Z",
-          "ledgerTo": "8185067915"
+          "start": "2026-11-30T14:33:10.968Z",
+          "ledgerFrom": "8289192394",
+          "end": "2026-11-30T14:36:52.694Z",
+          "ledgerTo": "8289266056"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "8185035101",
-          "timestamp": "2026-11-23T13:19:31.303644Z"
+          "version": "8289187622",
+          "timestamp": "2026-11-30T14:32:57.653275Z"
         },
         "watermarkAfter": {
-          "version": "8185036722",
-          "timestamp": "2026-11-23T13:19:41.369644Z"
+          "version": "8289190901",
+          "timestamp": "2026-11-30T14:33:06.262247Z"
         },
         "sanity": {
           "check": "counted <= store and owed <= what all shares are owed, per vault and token",
@@ -7407,22 +7412,22 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T13:22:40.736Z",
+      "lastSuccessAt": "2026-11-30T14:36:52.694Z",
       "totals": {
         "face": {
-          "positions": 10035,
-          "owners": 3555,
-          "usd": 24685.802939142526,
-          "unpriced": 433,
-          "ownersMin10": 430
+          "positions": 10022,
+          "owners": 3551,
+          "usd": 24450.669167958953,
+          "unpriced": 432,
+          "ownersMin10": 428
         },
         "byStatus": {
           "recoverable": {
-            "positions": 5984,
-            "owners": 3442,
-            "usd": 5991.810297751859,
-            "unpriced": 433,
-            "ownersMin10": 70
+            "positions": 5976,
+            "owners": 3438,
+            "usd": 5874.344619295119,
+            "unpriced": 432,
+            "ownersMin10": 67
           },
           "team_gated": {
             "positions": 0,
@@ -7432,8 +7437,8 @@
             "ownersMin10": 0
           },
           "blocked": {
-            "positions": 4044,
-            "owners": 2453,
+            "positions": 4039,
+            "owners": 2450,
             "usd": 0,
             "unpriced": 0,
             "ownersMin10": 0
@@ -7441,7 +7446,7 @@
           "contract_held": {
             "positions": 7,
             "owners": 4,
-            "usd": 1.12861413273988,
+            "usd": 1.1133803143726402,
             "unpriced": 0,
             "ownersMin10": 0
           },
@@ -7455,11 +7460,11 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 5984,
-            "owners": 3442,
-            "usd": 5991.810297751859,
-            "unpriced": 433,
-            "ownersMin10": 70
+            "positions": 5976,
+            "owners": 3438,
+            "usd": 5874.344619295119,
+            "unpriced": 432,
+            "ownersMin10": 67
           },
           "team_gated": {
             "positions": 0,
@@ -7469,16 +7474,16 @@
             "ownersMin10": 0
           },
           "blocked": {
-            "positions": 4044,
-            "owners": 2453,
-            "usd": 18688.024655655423,
+            "positions": 4039,
+            "owners": 2450,
+            "usd": 18570.371738033842,
             "unpriced": 0,
             "ownersMin10": 269
           },
           "contract_held": {
             "positions": 7,
             "owners": 4,
-            "usd": 5.96798573524481,
+            "usd": 5.95281062991518,
             "unpriced": 0,
             "ownersMin10": 0
           },
@@ -7492,18 +7497,18 @@
         },
         "aged": {
           "ge30": {
-            "positions": 5978,
-            "owners": 3440,
-            "usd": 5972.982024801956,
-            "unpriced": 433,
-            "ownersMin10": 69
+            "positions": 5970,
+            "owners": 3436,
+            "usd": 5855.811304104977,
+            "unpriced": 432,
+            "ownersMin10": 66
           },
           "ge90": {
-            "positions": 5943,
-            "owners": 3423,
-            "usd": 5972.977917513538,
-            "unpriced": 433,
-            "ownersMin10": 69
+            "positions": 5935,
+            "owners": 3419,
+            "usd": 5855.807214069494,
+            "unpriced": 432,
+            "ownersMin10": 66
           },
           "ge180": {
             "positions": 0,
@@ -7545,11 +7550,11 @@
             "ownersMin10": 0
           },
           "protocol_closure": {
-            "positions": 5984,
-            "owners": 3442,
-            "usd": 5991.810297751859,
-            "unpriced": 433,
-            "ownersMin10": 70
+            "positions": 5976,
+            "owners": 3438,
+            "usd": 5874.344619295119,
+            "unpriced": 432,
+            "ownersMin10": 67
           },
           "position_interaction": {
             "positions": 0,
@@ -7567,13 +7572,13 @@
           }
         },
         "headline": {
-          "positions": 5943,
-          "owners": 3423,
-          "usd": 5972.977917513538,
-          "unpriced": 433,
-          "ownersMin10": 69
+          "positions": 5935,
+          "owners": 3419,
+          "usd": 5855.807214069494,
+          "unpriced": 432,
+          "ownersMin10": 66
         },
-        "headlineTopOwnerShare": 0.14084051953602172,
+        "headlineTopOwnerShare": 0.14136897024124603,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -7585,15 +7590,15 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 4959
+          "positions": 4989
         },
         {
           "upTo": 10,
-          "positions": 518
+          "positions": 485
         },
         {
           "upTo": 100,
-          "positions": 64
+          "positions": 60
         },
         {
           "upTo": 1000,
@@ -7622,9 +7627,9 @@
           {
             "asset": "0x5b5c9ec5e88ddd6697b5b2f9f0a8e03eae1186c47fa4d934798632dc2987b249",
             "status": "recoverable",
-            "raw": "237449202",
-            "positions": 31,
-            "owners": 30,
+            "raw": "235830318",
+            "positions": 30,
+            "owners": 29,
             "symbol": "gstAPT",
             "decimals": 8
           }
@@ -7656,38 +7661,38 @@
         "scope": "current_delegator_balances rows with pool_type=inactive_shares and shares>0 (stake_processor)",
         "enumeration": {
           "pages": 16,
-          "newCandidates": 1,
+          "newCandidates": 0,
           "candidates": 135,
-          "start": "2026-11-23T13:22:42.822Z",
-          "end": "2026-11-23T13:22:43.005Z"
+          "start": "2026-11-30T14:36:55.643Z",
+          "end": "2026-11-30T14:36:56.056Z"
         },
         "verification": {
-          "read": 120,
-          "incomplete": 94,
-          "notReread": 95,
-          "start": "2026-11-23T13:22:43.039Z",
-          "ledgerFrom": "240810939",
-          "end": "2026-11-23T13:23:44.533Z",
-          "ledgerTo": "240811057"
+          "read": 123,
+          "incomplete": 98,
+          "notReread": 90,
+          "start": "2026-11-30T14:36:56.383Z",
+          "ledgerFrom": "242057256",
+          "end": "2026-11-30T14:38:07.182Z",
+          "ledgerTo": "242057392"
         },
         "completeness": "degraded",
         "degradedReasons": [
-          "94 owners read incompletely; their previous positions are kept",
-          "95 positions not re-read this run"
+          "98 owners read incompletely; their previous positions are kept",
+          "90 positions not re-read this run"
         ],
         "errors": [
-          "pool 0x830bfd0cd58b06dc938d409b6f3bc8ee97818ffcf9b32d714c068454afb644c7: Error: view 0x1::delegation_pool::get_stake: HTTP 429 rate limited\n",
           "pool 0x1ef54ef84e7fb389095f83021755dd71bb51cbfbc8124a4349ec619f9d901f1f: Error: view 0x1::delegation_pool::get_stake: HTTP 429 rate limited\n",
+          "pool 0x830bfd0cd58b06dc938d409b6f3bc8ee97818ffcf9b32d714c068454afb644c7: Error: view 0x1::delegation_pool::get_stake: HTTP 429 rate limited\n",
           "pool 0xccba2d929183a642f64d10d27bae0947c112ed7f5427ca3c64a1f0dd0b4b76ea: Error: view 0x1::delegation_pool::get_stake: HTTP 429 rate limited\n",
           "pool 0x39f116ee9ef048895bff51a5ce62229d153a6fe855798fa75810fd2b85008b9c: Error: view 0x1::delegation_pool::get_stake: HTTP 429 rate limited\n"
         ],
         "watermarkBefore": {
-          "version": "240810937",
-          "timestamp": "2026-11-23T13:22:39.360766Z"
+          "version": "242057254",
+          "timestamp": "2026-11-30T14:36:52.232847Z"
         },
         "watermarkAfter": {
-          "version": "240810937",
-          "timestamp": "2026-11-23T13:22:39.360766Z"
+          "version": "242057256",
+          "timestamp": "2026-11-30T14:36:53.277496Z"
         },
         "sanity": {
           "check": "sanity",
@@ -7699,19 +7704,19 @@
       "lastSuccessAt": "2026-11-02T11:43:28.365Z",
       "totals": {
         "face": {
-          "positions": 117,
-          "owners": 101,
-          "usd": 1774.900500693947,
+          "positions": 116,
+          "owners": 100,
+          "usd": 1746.122437950222,
           "unpriced": 0,
-          "ownersMin10": 9
+          "ownersMin10": 8
         },
         "byStatus": {
           "recoverable": {
-            "positions": 113,
-            "owners": 100,
-            "usd": 1480.1579863025304,
+            "positions": 112,
+            "owners": 99,
+            "usd": 1452.422760514872,
             "unpriced": 0,
-            "ownersMin10": 8
+            "ownersMin10": 7
           },
           "team_gated": {
             "positions": 0,
@@ -7730,7 +7735,7 @@
           "contract_held": {
             "positions": 4,
             "owners": 1,
-            "usd": 294.74251439141676,
+            "usd": 293.69967743535005,
             "unpriced": 0,
             "ownersMin10": 1
           },
@@ -7744,11 +7749,11 @@
         },
         "faceByStatus": {
           "recoverable": {
-            "positions": 113,
-            "owners": 100,
-            "usd": 1480.1579863025304,
+            "positions": 112,
+            "owners": 99,
+            "usd": 1452.422760514872,
             "unpriced": 0,
-            "ownersMin10": 8
+            "ownersMin10": 7
           },
           "team_gated": {
             "positions": 0,
@@ -7767,7 +7772,7 @@
           "contract_held": {
             "positions": 4,
             "owners": 1,
-            "usd": 294.74251439141676,
+            "usd": 293.69967743535005,
             "unpriced": 0,
             "ownersMin10": 1
           },
@@ -7781,25 +7786,25 @@
         },
         "aged": {
           "ge30": {
-            "positions": 98,
-            "owners": 89,
-            "usd": 1462.9368038928874,
-            "unpriced": 0,
-            "ownersMin10": 8
-          },
-          "ge90": {
-            "positions": 82,
-            "owners": 74,
-            "usd": 1399.547557002628,
+            "positions": 97,
+            "owners": 88,
+            "usd": 1435.2625088653574,
             "unpriced": 0,
             "ownersMin10": 7
           },
-          "ge180": {
-            "positions": 46,
-            "owners": 43,
-            "usd": 63.928295058346016,
+          "ge90": {
+            "positions": 81,
+            "owners": 73,
+            "usd": 1372.0975412902517,
             "unpriced": 0,
-            "ownersMin10": 2
+            "ownersMin10": 6
+          },
+          "ge180": {
+            "positions": 50,
+            "owners": 46,
+            "usd": 51.026473270837606,
+            "unpriced": 0,
+            "ownersMin10": 1
           }
         },
         "agedEstimated": {
@@ -7827,11 +7832,11 @@
         },
         "byAgeBasis": {
           "onchain_maturity": {
-            "positions": 100,
-            "owners": 90,
-            "usd": 1471.7936728896807,
+            "positions": 99,
+            "owners": 89,
+            "usd": 1444.088041119557,
             "unpriced": 0,
-            "ownersMin10": 8
+            "ownersMin10": 7
           },
           "protocol_closure": {
             "positions": 0,
@@ -7850,19 +7855,19 @@
           "unknown": {
             "positions": 13,
             "owners": 10,
-            "usd": 8.364313412849363,
+            "usd": 8.334719395314927,
             "unpriced": 0,
             "ownersMin10": 0
           }
         },
         "headline": {
-          "positions": 82,
-          "owners": 74,
-          "usd": 1399.547557002628,
+          "positions": 81,
+          "owners": 73,
+          "usd": 1372.0975412902517,
           "unpriced": 0,
-          "ownersMin10": 7
+          "ownersMin10": 6
         },
-        "headlineTopOwnerShare": 0.2329287098520612,
+        "headlineTopOwnerShare": 0.23674803391467364,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -7882,7 +7887,7 @@
         },
         {
           "upTo": 100,
-          "positions": 4
+          "positions": 3
         },
         {
           "upTo": 1000,
@@ -7928,28 +7933,28 @@
           "pages": 1,
           "newCandidates": 0,
           "candidates": 0,
-          "start": "2026-11-23T12:51:41.715Z",
-          "end": "2026-11-23T12:51:42.047Z"
+          "start": "2026-11-30T13:47:11.701Z",
+          "end": "2026-11-30T13:47:12.608Z"
         },
         "verification": {
           "read": 0,
           "incomplete": 0,
           "notReread": 0,
-          "start": "2026-11-23T12:51:42.061Z",
-          "ledgerFrom": "240807225",
-          "end": "2026-11-23T12:51:42.061Z",
-          "ledgerTo": "240807225"
+          "start": "2026-11-30T13:47:12.723Z",
+          "ledgerFrom": "242051333",
+          "end": "2026-11-30T13:47:12.723Z",
+          "ledgerTo": "242051333"
         },
         "completeness": "complete",
         "degradedReasons": [],
         "errors": [],
         "watermarkBefore": {
-          "version": "240807223",
-          "timestamp": "2026-11-23T12:51:38.339474Z"
+          "version": "242051331",
+          "timestamp": "2026-11-30T13:47:08.505618Z"
         },
         "watermarkAfter": {
-          "version": "240807225",
-          "timestamp": "2026-11-23T12:51:39.384311Z"
+          "version": "242051333",
+          "timestamp": "2026-11-30T13:47:09.554002Z"
         },
         "sanity": {
           "check": "per pool: sum of delegator active stake <= stake::get_stake(pool).active",
@@ -7958,7 +7963,7 @@
         }
       },
       "ownerRules": 2,
-      "lastSuccessAt": "2026-11-23T12:51:42.061Z",
+      "lastSuccessAt": "2026-11-30T13:47:12.723Z",
       "totals": {
         "face": {
           "positions": 0,
@@ -8191,21 +8196,22 @@
           "pages": 0,
           "newCandidates": 0,
           "candidates": 0,
-          "start": "2026-11-23T13:23:49.594Z"
+          "start": "2026-11-30T14:38:12.944Z"
         },
         "verification": {
           "read": 0,
           "incomplete": 0,
-          "notReread": 0
+          "notReread": 5618
         },
         "completeness": "degraded",
         "degradedReasons": [
-          "run failed: Error: indexer: [{\"message\":\"database query error\",\"extensions\":{\"path\":\"$\",\"code\":\"unexpected\"}}]"
+          "run failed: Error: indexer: [{\"message\":\"database query error\",\"extensions\":{\"path\":\"$\",\"code\":\"unexpected\"}}]",
+          "5618 positions not re-read this run"
         ],
         "errors": [],
         "watermarkBefore": {
-          "version": "240811065",
-          "timestamp": "2026-11-23T13:23:46.054646Z"
+          "version": "242057402",
+          "timestamp": "2026-11-30T14:38:09.428728Z"
         }
       },
       "ownerRules": 2,
@@ -8214,7 +8220,7 @@
         "face": {
           "positions": 5618,
           "owners": 4924,
-          "usd": 3012.7618185799083,
+          "usd": 3002.1022794539335,
           "unpriced": 0,
           "ownersMin10": 8
         },
@@ -8222,7 +8228,7 @@
           "recoverable": {
             "positions": 5618,
             "owners": 4924,
-            "usd": 3012.7618185799083,
+            "usd": 3002.1022794539335,
             "unpriced": 0,
             "ownersMin10": 8
           },
@@ -8259,7 +8265,7 @@
           "recoverable": {
             "positions": 5618,
             "owners": 4924,
-            "usd": 3012.7618185799083,
+            "usd": 3002.1022794539335,
             "unpriced": 0,
             "ownersMin10": 8
           },
@@ -8296,21 +8302,21 @@
           "ge30": {
             "positions": 5618,
             "owners": 4924,
-            "usd": 3012.7618185799083,
+            "usd": 3002.1022794539335,
             "unpriced": 0,
             "ownersMin10": 8
           },
           "ge90": {
             "positions": 5618,
             "owners": 4924,
-            "usd": 3012.7618185799083,
+            "usd": 3002.1022794539335,
             "unpriced": 0,
             "ownersMin10": 8
           },
           "ge180": {
             "positions": 5618,
             "owners": 4924,
-            "usd": 3012.7618185799083,
+            "usd": 3002.1022794539335,
             "unpriced": 0,
             "ownersMin10": 8
           }
@@ -8342,7 +8348,7 @@
           "onchain_maturity": {
             "positions": 5618,
             "owners": 4924,
-            "usd": 3012.7618185799083,
+            "usd": 3002.1022794539335,
             "unpriced": 0,
             "ownersMin10": 8
           },
@@ -8371,11 +8377,11 @@
         "headline": {
           "positions": 5618,
           "owners": 4924,
-          "usd": 3012.7618185799083,
+          "usd": 3002.1022794539335,
           "unpriced": 0,
           "ownersMin10": 8
         },
-        "headlineTopOwnerShare": 0.841911280004594,
+        "headlineTopOwnerShare": 0.8419112800045927,
         "unverified": {
           "positions": 0,
           "owners": 0,
@@ -8387,11 +8393,11 @@
       "sizeBands": [
         {
           "upTo": 1,
-          "positions": 5556
+          "positions": 5557
         },
         {
           "upTo": 10,
-          "positions": 53
+          "positions": 52
         },
         {
           "upTo": 100,
@@ -8439,41 +8445,43 @@
         "scope": "stores holding any 0xb10bd32b3979c9d04272c769d9ef52afbc6edc4bf03982a9e326b96ac25e7f2d::vault shares token (current_fungible_asset_balances), plus stakers in 0x113a1769acc5ce21b5ece6f9533eef6dd34c758911fa5235124c87ff1298633b::multi_rewards (user_staked_balances) with their stakes and withdrawals from version 156180000",
         "enumeration": {
           "pages": 113,
-          "newCandidates": 0,
-          "candidates": 8050,
-          "start": "2026-11-23T13:23:55.046Z",
-          "end": "2026-11-23T13:24:56.430Z"
+          "newCandidates": 1,
+          "candidates": 8051,
+          "start": "2026-11-30T14:38:21.238Z",
+          "end": "2026-11-30T14:39:21.459Z"
         },
         "verification": {
-          "read": 2744,
-          "incomplete": 2744,
+          "read": 4508,
+          "incomplete": 4508,
           "notReread": 0,
-          "start": "2026-11-23T13:24:56.536Z",
-          "ledgerFrom": "240811198",
-          "end": "2026-11-23T13:54:22.184Z",
-          "ledgerTo": "240814732"
+          "start": "2026-11-30T14:39:22.152Z",
+          "ledgerFrom": "242057567",
+          "end": "2026-11-30T15:30:26.245Z",
+          "ledgerTo": "242063614"
         },
         "completeness": "degraded",
         "degradedReasons": [
-          "2744 owners read incompletely; their previous positions are kept"
+          "4508 owners read incompletely; their previous positions are kept"
         ],
         "errors": [
-          "0xc8fdcd7309afdf663bd52c9d15d685e0f07d34ed60778b3ebf7ea3de60700bc3: Error: view 0x113a1769acc5ce21b5ece6f9533eef6dd34c758911fa5235124c87ff1298633b::multi_rewards::get_user_staked_balance: HTTP 429 rate limited\n",
-          "0xe005014fbdd053aebf97b9a36dfeed790d337f571fa9d37690f527acb3015e02: Error: view 0x1::primary_fungible_store::balance: HTTP 429 rate limited\n",
-          "0xc8fdcd7309afdf663bd52c9d15d685e0f07d34ed60778b3ebf7ea3de60700bc3: Error: view 0x1::primary_fungible_store::balance: HTTP 429 rate limited\n",
-          "0xcaf6b539eabdaac01027a6a4538f1276c13026bbf1e2219e8ff0172ad8c3b4ae: Error: view 0x1::primary_fungible_store::balance: HTTP 429 rate limited\n",
           "0x7014b5b832067e6b3bfae039ed3dfb0ae97afee4649703dd2fd0a1acf3c06983: Error: view 0x113a1769acc5ce21b5ece6f9533eef6dd34c758911fa5235124c87ff1298633b::multi_rewards::get_user_staked_balance: HTTP 429 rate limited\n",
           "0xcaf6b539eabdaac01027a6a4538f1276c13026bbf1e2219e8ff0172ad8c3b4ae: Error: view 0x113a1769acc5ce21b5ece6f9533eef6dd34c758911fa5235124c87ff1298633b::multi_rewards::get_user_staked_balance: HTTP 429 rate limited\n",
+          "0x14885b3fbcb8b5d12393315173307dc59adeba3ed209267dde94ebc12e771c04: Error: view 0x1::primary_fungible_store::balance: HTTP 429 rate limited\n",
+          "0xc8fdcd7309afdf663bd52c9d15d685e0f07d34ed60778b3ebf7ea3de60700bc3: Error: view 0x1::primary_fungible_store::balance: HTTP 429 rate limited\n",
+          "0xe005014fbdd053aebf97b9a36dfeed790d337f571fa9d37690f527acb3015e02: Error: view 0x113a1769acc5ce21b5ece6f9533eef6dd34c758911fa5235124c87ff1298633b::multi_rewards::get_user_staked_balance: HTTP 429 rate limited\n",
           "0x7014b5b832067e6b3bfae039ed3dfb0ae97afee4649703dd2fd0a1acf3c06983: Error: view 0x1::primary_fungible_store::balance: HTTP 429 rate limited\n",
+          "0xcaf6b539eabdaac01027a6a4538f1276c13026bbf1e2219e8ff0172ad8c3b4ae: Error: view 0x1::primary_fungible_store::balance: HTTP 429 rate limited\n",
+          "0xc8fdcd7309afdf663bd52c9d15d685e0f07d34ed60778b3ebf7ea3de60700bc3: Error: view 0x113a1769acc5ce21b5ece6f9533eef6dd34c758911fa5235124c87ff1298633b::multi_rewards::get_user_staked_balance: HTTP 429 rate limited\n",
+          "0xe005014fbdd053aebf97b9a36dfeed790d337f571fa9d37690f527acb3015e02: Error: view 0x1::primary_fungible_store::balance: HTTP 429 rate limited\n",
           "Error: view 0x707462571715301b063d79c2cdb57c3bd1cfe2189889793b00077ceed86e0219::rewards_view::get_user_pool_positions: HTTP 429 rate limited\n"
         ],
         "watermarkBefore": {
-          "version": "240811077",
-          "timestamp": "2026-11-23T13:23:52.348138Z"
+          "version": "242057418",
+          "timestamp": "2026-11-30T14:38:17.780063Z"
         },
         "watermarkAfter": {
-          "version": "240811198",
-          "timestamp": "2026-11-23T13:24:53.389921Z"
+          "version": "242057565",
+          "timestamp": "2026-11-30T14:39:18.592522Z"
         },
         "sanity": {
           "check": "none",
@@ -8487,7 +8495,7 @@
         "face": {
           "positions": 3527,
           "owners": 2335,
-          "usd": 441288.9327059233,
+          "usd": 422914.6148116723,
           "unpriced": 438,
           "ownersMin10": 104
         },
@@ -8495,14 +8503,14 @@
           "recoverable": {
             "positions": 818,
             "owners": 727,
-            "usd": 689.1728704985638,
+            "usd": 686.06110836614,
             "unpriced": 69,
             "ownersMin10": 12
           },
           "team_gated": {
             "positions": 13,
             "owners": 13,
-            "usd": 625.7555927999999,
+            "usd": 599.3342397120002,
             "unpriced": 0,
             "ownersMin10": 4
           },
@@ -8516,7 +8524,7 @@
           "contract_held": {
             "positions": 40,
             "owners": 10,
-            "usd": 433161.8770205755,
+            "usd": 414872.751817181,
             "unpriced": 17,
             "ownersMin10": 2
           },
@@ -8532,51 +8540,51 @@
           "recoverable": {
             "positions": 818,
             "owners": 727,
-            "usd": 689.1728704985638,
+            "usd": 686.06110836614,
             "unpriced": 69,
             "ownersMin10": 12
           },
           "team_gated": {
             "positions": 13,
             "owners": 13,
-            "usd": 625.7555927999999,
+            "usd": 599.3342397120002,
             "unpriced": 0,
             "ownersMin10": 4
           },
           "blocked": {
             "positions": 2646,
             "owners": 1892,
-            "usd": 6726.508633824145,
+            "usd": 6672.218145754374,
             "unpriced": 338,
             "ownersMin10": 89
           },
           "contract_held": {
             "positions": 40,
             "owners": 10,
-            "usd": 433247.4929051925,
+            "usd": 414956.99862379755,
             "unpriced": 30,
             "ownersMin10": 2
           },
           "unknown": {
             "positions": 10,
             "owners": 10,
-            "usd": 0.0027036060263250002,
+            "usd": 0.0026940403201875006,
             "unpriced": 1,
             "ownersMin10": 0
           }
         },
         "aged": {
           "ge30": {
-            "positions": 817,
-            "owners": 726,
-            "usd": 685.9366905581128,
+            "positions": 818,
+            "owners": 727,
+            "usd": 686.06110836614,
             "unpriced": 69,
             "ownersMin10": 12
           },
           "ge90": {
             "positions": 25,
             "owners": 21,
-            "usd": 17.40674595,
+            "usd": 16.671778837999998,
             "unpriced": 18,
             "ownersMin10": 1
           },
@@ -8622,7 +8630,7 @@
           "protocol_closure": {
             "positions": 818,
             "owners": 727,
-            "usd": 689.1728704985638,
+            "usd": 686.06110836614,
             "unpriced": 69,
             "ownersMin10": 12
           },
@@ -8644,7 +8652,7 @@
         "headline": {
           "positions": 25,
           "owners": 21,
-          "usd": 17.40674595,
+          "usd": 16.671778837999998,
           "unpriced": 18,
           "ownersMin10": 1
         },
@@ -8942,34 +8950,35 @@
           "pages": 9,
           "newCandidates": 0,
           "candidates": 7301,
-          "start": "2026-11-23T13:54:22.355Z",
-          "end": "2026-11-23T13:54:27.403Z"
+          "start": "2026-11-30T15:30:26.577Z",
+          "end": "2026-11-30T15:30:37.767Z"
         },
         "verification": {
-          "read": 4190,
-          "incomplete": 4190,
+          "read": 5213,
+          "incomplete": 5212,
           "notReread": 6849,
-          "start": "2026-11-23T13:54:27.427Z",
-          "ledgerFrom": "240814742",
-          "end": "2026-11-23T14:38:28.462Z",
-          "ledgerTo": "240820815"
+          "start": "2026-11-30T15:30:37.843Z",
+          "ledgerFrom": "242063636",
+          "end": "2026-11-30T16:28:52.548Z",
+          "ledgerTo": "242070601"
         },
         "completeness": "degraded",
         "degradedReasons": [
-          "4190 owners read incompletely; their previous positions are kept",
+          "5212 owners read incompletely; their previous positions are kept",
           "6849 positions not re-read this run",
           "sanity check failed"
         ],
         "errors": [
           "Error: view 0xccd2621d2897d407e06d18e6ebe3be0e6d9b61f1e809dd49360522b9105812cf::portfolio::portfolio_view: HTTP 429 rate limited\n",
-          "Error: view 0xccd2621d2897d407e06d18e6ebe3be0e6d9b61f1e809dd49360522b9105812cf::broker::calc_coins_from_lnotes: HTTP 429 rate limited\n",
           "0xccd2621d2897d407e06d18e6ebe3be0e6d9b61f1e809dd49360522b9105812cf::coins::USDC: Error: view 0xccd2621d2897d407e06d18e6ebe3be0e6d9b61f1e809dd49360522b9105812cf::map::get_metadata: HTTP 429 rate limited\n",
+          "Error: view 0xccd2621d2897d407e06d18e6ebe3be0e6d9b61f1e809dd49360522b9105812cf::broker::calc_coins_from_lnotes: HTTP 429 rate limited\n",
+          "0xccd2621d2897d407e06d18e6ebe3be0e6d9b61f1e809dd49360522b9105812cf::coins::MOVE: Error: view 0xccd2621d2897d407e06d18e6ebe3be0e6d9b61f1e809dd49360522b9105812cf::broker::calc_coins_from_dnotes: HTTP 429 rate limited\n",
           "0xccd2621d2897d407e06d18e6ebe3be0e6d9b61f1e809dd49360522b9105812cf::coins::MOVE: Error: view 0x1::fungible_asset::decimals: HTTP 429 rate limited\n"
         ],
         "sanity": {
           "check": "deposits found per market <= broker available + borrowed",
           "ok": false,
-          "detail": "LBTC 99.99%; MOVE 107.38%; USDC 99.99%; USDa 20.67%; USDt 106.47%; WBTC 131.17%; WETH 103.72%; EZETH 1.53%; RSETH 88.98%; STBTC 50.77%; SUSDa 99.99%; USDCx 100.00%; WEETH 248.84%; SAVUSD 100.09%; AptosCoin 92.72%"
+          "detail": "LBTC 99.99%; MOVE 107.64%; USDC 101.12%; USDa 20.67%; USDt 106.47%; WBTC 131.17%; WETH 103.72%; EZETH 1.53%; RSETH 88.98%; STBTC 50.77%; SUSDa 99.99%; USDCx 100.00%; WEETH 248.84%; SAVUSD 4837639.35%; AptosCoin 92.72%"
         }
       },
       "ownerRules": 2,
@@ -8978,7 +8987,7 @@
         "face": {
           "positions": 5979,
           "owners": 2678,
-          "usd": 10568.131238980648,
+          "usd": 10530.397145856316,
           "unpriced": 1755,
           "ownersMin10": 20
         },
@@ -8993,7 +9002,7 @@
           "team_gated": {
             "positions": 2971,
             "owners": 2660,
-            "usd": 9205.82534912157,
+            "usd": 9172.911453639252,
             "unpriced": 867,
             "ownersMin10": 19
           },
@@ -9007,7 +9016,7 @@
           "contract_held": {
             "positions": 2,
             "owners": 1,
-            "usd": 0.00024280484390180003,
+            "usd": 0.00024194576910950002,
             "unpriced": 0,
             "ownersMin10": 0
           },
@@ -9030,21 +9039,21 @@
           "team_gated": {
             "positions": 2971,
             "owners": 2660,
-            "usd": 9205.82534912157,
+            "usd": 9172.911453639252,
             "unpriced": 867,
             "ownersMin10": 19
           },
           "blocked": {
             "positions": 3006,
             "owners": 2677,
-            "usd": 1362.3053490554848,
+            "usd": 1357.485153326887,
             "unpriced": 888,
             "ownersMin10": 5
           },
           "contract_held": {
             "positions": 2,
             "owners": 1,
-            "usd": 0.0005408035988190001,
+            "usd": 0.0005388901660725,
             "unpriced": 0,
             "ownersMin10": 0
           },
@@ -9346,21 +9355,21 @@
     }
   ],
   "global": {
-    "headlineUsd": 5812016.949050215,
-    "headlineOwners": 148246,
-    "headlineOwnersMin10": 7221,
-    "recoverableUsd": 6814494.151757187,
+    "headlineUsd": 3923355.201152097,
+    "headlineOwners": 148338,
+    "headlineOwnersMin10": 7070,
+    "recoverableUsd": 6401630.267793469,
     "byChain": {
       "aptos": {
-        "headlineOwners": 143350,
-        "headlineOwnersMin10": 7205
+        "headlineOwners": 143443,
+        "headlineOwnersMin10": 7055
       },
       "movement": {
-        "headlineOwners": 4982,
-        "headlineOwnersMin10": 16
+        "headlineOwners": 4981,
+        "headlineOwnersMin10": 15
       }
     },
-    "requests": 140649,
+    "requests": 215811,
     "requestCap": 300000
   }
 }
